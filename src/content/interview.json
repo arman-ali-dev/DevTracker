@@ -1,2074 +1,3145 @@
 [
   {
-    "id": "java-basics-001",
+    "id": "001",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Explain the structure of a Java program."
   },
   {
-    "id": "java-basics-002",
+    "id": "002",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why is the main method public static void main(String[] args)?"
   },
   {
-    "id": "java-basics-003",
+    "id": "003",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What happens if we remove static from main?"
   },
   {
-    "id": "java-basics-004",
+    "id": "004",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we change public to private in main?"
   },
   {
-    "id": "java-basics-005",
+    "id": "005",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we overload main? Can we override it?"
   },
   {
-    "id": "java-basics-006",
+    "id": "006",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What happens if the public class name does not match the file name?"
   },
   {
-    "id": "java-basics-007",
+    "id": "007",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can a Java program have more than one main method?"
   },
   {
-    "id": "java-basics-008",
+    "id": "008",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we make the main() method final?"
   },
   {
-    "id": "java-basics-009",
+    "id": "009",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we change the return type of the main() method?"
   },
   {
-    "id": "java-basics-010",
+    "id": "010",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can a Java program run without a main() method?"
   },
   {
-    "id": "java-basics-011",
+    "id": "011",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between JDK, JRE, and JVM?"
   },
   {
-    "id": "java-basics-012",
+    "id": "012",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why is Java platform-independent?"
   },
   {
-    "id": "java-basics-013",
+    "id": "013",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is bytecode in Java?"
   },
   {
-    "id": "java-basics-014",
+    "id": "014",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between JIT compiler and interpreter?"
   },
   {
-    "id": "java-basics-015",
+    "id": "015",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What happens when we compile and run a Java program?"
   },
   {
-    "id": "java-basics-016",
+    "id": "016",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are the primitive data types in Java?"
   },
   {
-    "id": "java-basics-017",
+    "id": "017",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are the eight primitive data types in Java?"
   },
   {
-    "id": "java-basics-018",
+    "id": "018",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between primitive types and reference types?"
   },
   {
-    "id": "java-basics-019",
+    "id": "019",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are the default values of primitive and reference type instance variables in Java?"
   },
   {
-    "id": "java-basics-020",
+    "id": "020",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Is String a primitive type or a reference type? Why?"
   },
   {
-    "id": "java-basics-021",
+    "id": "021",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are the default values of instance variables?"
   },
   {
-    "id": "java-basics-022",
+    "id": "022",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why don't local variables get default values?"
   },
   {
-    "id": "java-basics-023",
+    "id": "023",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between instance variables and local variables?"
   },
   {
-    "id": "java-basics-024",
+    "id": "024",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we use a local variable without initializing it? Why?"
   },
   {
-    "id": "java-basics-025",
+    "id": "025",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the default value of a char variable in Java, and how can we represent it?"
   },
   {
-    "id": "java-basics-026",
+    "id": "026",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why should you not use double or float for money calculations, and what should you use instead?"
   },
   {
-    "id": "java-basics-027",
+    "id": "027",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between widening and narrowing type casting?"
   },
   {
-    "id": "java-basics-028",
+    "id": "028",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can narrowing type casting cause data loss? Give an example."
   },
   {
-    "id": "java-basics-029",
+    "id": "029",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What happens when an int overflows in Java?"
   },
   {
-    "id": "java-basics-030",
+    "id": "030",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between pre-increment (++x) and post-increment (x++)?"
   },
   {
-    "id": "java-basics-031",
+    "id": "031",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can we use pre-increment and post-increment with floating-point variables, such as float and double?"
   },
   {
-    "id": "java-basics-032",
+    "id": "032",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between float and double?"
   },
   {
-    "id": "java-basics-033",
+    "id": "033",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why is double more precise than float?"
   },
   {
-    "id": "java-basics-034",
+    "id": "034",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why does Java treat a decimal literal like 3.14 as double by default?"
   },
   {
-    "id": "java-basics-035",
+    "id": "035",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why do we use the f suffix when assigning a decimal value to a float variable?"
   },
   {
-    "id": "java-basics-036",
+    "id": "036",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can float and double represent every decimal value accurately? Why or why not?"
   },
   {
-    "id": "java-basics-037",
+    "id": "037",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between == and equals() for Strings?"
   },
   {
-    "id": "java-basics-038",
+    "id": "038",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the String pool?"
   },
   {
-    "id": "java-basics-039",
+    "id": "039",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between a String literal and a String object created using new?"
   },
   {
-    "id": "java-basics-040",
+    "id": "040",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why is String immutable in Java, and what are the benefits?"
   },
   {
-    "id": "java-basics-041",
+    "id": "041",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between String, StringBuilder, and StringBuffer?"
   },
   {
-    "id": "java-basics-042",
+    "id": "042",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between mutable and immutable objects in Java?"
   },
   {
-    "id": "java-basics-043",
+    "id": "043",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "When should we use String, StringBuilder, and StringBuffer?"
   },
   {
-    "id": "java-basics-044",
+    "id": "044",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why is StringBuilder faster than StringBuffer?"
   },
   {
-    "id": "java-basics-045",
+    "id": "045",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are wrapper classes?"
   },
   {
-    "id": "java-basics-046",
+    "id": "046",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are autoboxing and unboxing?"
   },
   {
-    "id": "java-basics-047",
+    "id": "047",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why do we need wrapper classes in Java?"
   },
   {
-    "id": "java-basics-048",
+    "id": "048",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why does Integer a = 127, b = 127; a == b return true, but the same with 128 returns false?"
   },
   {
-    "id": "java-basics-049",
+    "id": "049",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Is Java pass-by-value or pass-by-reference? Explain with a primitive and an object example."
   },
   {
-    "id": "java-basics-050",
+    "id": "050",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between local, instance, and static variables in terms of scope, lifetime, and default values?"
   },
   {
-    "id": "java-basics-051",
+    "id": "051",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "When can unboxing cause a NullPointerException?"
   },
   {
-    "id": "java-basics-052",
+    "id": "052",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "How many objects are created by String s = new String(\"hello\");?"
   },
   {
-    "id": "java-basics-053",
+    "id": "053",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is the difference between an array and an ArrayList?"
   },
   {
-    "id": "java-basics-054",
+    "id": "054",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are varargs?"
   },
   {
-    "id": "java-basics-055",
+    "id": "055",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Can a method have multiple varargs parameters?"
   },
   {
-    "id": "java-basics-056",
+    "id": "056",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "Why must the varargs parameter be the last parameter in a method?"
   },
   {
-    "id": "java-basics-057",
+    "id": "057",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "How are varargs treated inside a method?"
   },
   {
-    "id": "java-basics-058",
+    "id": "058",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What are Generics in Java, and why do we use them?"
   },
   {
-    "id": "java-basics-059",
+    "id": "059",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "How do you write a generic class or method with a bounded type parameter (T extends Number)?"
   },
   {
-    "id": "java-basics-060",
+    "id": "060",
     "group": "Core Java",
     "topic": "Java Fundamentals",
     "priority": "must",
     "question": "What is type erasure in Java generics?"
   },
   {
-    "id": "java-basics-061",
+    "id": "061",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are the four pillars of OOP? Explain each with a real-world example."
   },
   {
-    "id": "java-basics-062",
+    "id": "062",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between abstraction and encapsulation?"
   },
   {
-    "id": "java-basics-063",
+    "id": "063",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is encapsulation, and how do you achieve it in Java?"
   },
   {
-    "id": "java-basics-064",
+    "id": "064",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is a constructor?"
   },
   {
-    "id": "java-basics-065",
+    "id": "065",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "When is a constructor called?"
   },
   {
-    "id": "java-basics-066",
+    "id": "066",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are the different types of constructors in Java?"
   },
   {
-    "id": "java-basics-067",
+    "id": "067",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can a constructor be overloaded?"
   },
   {
-    "id": "java-basics-068",
+    "id": "068",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can a constructor be inherited or overridden?"
   },
   {
-    "id": "java-basics-069",
+    "id": "069",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can a constructor be private?"
   },
   {
-    "id": "java-basics-070",
+    "id": "070",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can we call one constructor from another constructor?"
   },
   {
-    "id": "java-basics-071",
+    "id": "071",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between a constructor and a method?"
   },
   {
-    "id": "java-basics-072",
+    "id": "072",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the this keyword?"
   },
   {
-    "id": "java-basics-073",
+    "id": "073",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Why doesn't Java support multiple inheritance with classes?"
   },
   {
-    "id": "java-basics-074",
+    "id": "074",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the diamond problem?"
   },
   {
-    "id": "java-basics-075",
+    "id": "075",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the super keyword?"
   },
   {
-    "id": "java-basics-076",
+    "id": "076",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between method overloading and method overriding?"
   },
   {
-    "id": "java-basics-077",
+    "id": "077",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between compile-time polymorphism and runtime polymorphism?"
   },
   {
-    "id": "java-basics-078",
+    "id": "078",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are the rules for method overriding?"
   },
   {
-    "id": "java-basics-079",
+    "id": "079",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can you override static, private, or final methods?"
   },
   {
-    "id": "java-basics-080",
+    "id": "080",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between an abstract class and an interface, and when would you choose each?"
   },
   {
-    "id": "java-basics-081",
+    "id": "081",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are default and static methods in interfaces?"
   },
   {
-    "id": "java-basics-082",
+    "id": "082",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are the four access modifiers in Java?"
   },
   {
-    "id": "java-basics-083",
+    "id": "083",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the meaning of each access modifier?"
   },
   {
-    "id": "java-basics-084",
+    "id": "084",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What does the static keyword mean?"
   },
   {
-    "id": "java-basics-085",
+    "id": "085",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "How is the final keyword used with variables, methods, and classes?"
   },
   {
-    "id": "java-basics-086",
+    "id": "086",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between == and equals()?"
   },
   {
-    "id": "java-basics-087",
+    "id": "087",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are upcasting and downcasting?"
   },
   {
-    "id": "java-basics-088",
+    "id": "088",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between composition and inheritance?"
   },
   {
-    "id": "java-basics-089",
+    "id": "089",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is a static block?"
   },
   {
-    "id": "java-basics-090",
+    "id": "090",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "How do you create an immutable class in Java?"
   },
   {
-    "id": "java-basics-091",
+    "id": "091",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What do you mean by defensive copies?"
   },
   {
-    "id": "java-basics-092",
+    "id": "092",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is an inner class in Java?"
   },
   {
-    "id": "java-basics-093",
+    "id": "093",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are the types of inner classes in Java?"
   },
   {
-    "id": "java-basics-094",
+    "id": "094",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is an anonymous class?"
   },
   {
-    "id": "java-basics-095",
+    "id": "095",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between final, finally, and finalize?"
   },
   {
-    "id": "java-basics-096",
+    "id": "096",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is method hiding?"
   },
   {
-    "id": "java-basics-097",
+    "id": "097",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the relationship between equals() and hashCode()?"
   },
   {
-    "id": "java-basics-098",
+    "id": "098",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Is java 100% Object Oriented?"
   },
   {
-    "id": "java-basics-099",
+    "id": "099",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Execution's order: static block, instance block, constructor"
   },
   {
-    "id": "java-basics-100",
+    "id": "100",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Can we overload a method only changing by return type?"
   },
   {
-    "id": "java-basics-101",
+    "id": "101",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is Object class?"
   },
   {
-    "id": "java-basics-102",
+    "id": "102",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is toString()?"
   },
   {
-    "id": "java-basics-103",
+    "id": "103",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is getClass()?"
   },
   {
-    "id": "java-basics-104",
+    "id": "104",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is hashCode()?"
   },
   {
-    "id": "java-basics-105",
+    "id": "105",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What is the difference between Association, aggregation and composition?"
   },
   {
-    "id": "java-basics-106",
+    "id": "106",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "What are types of inheritance?"
   },
   {
-    "id": "java-basics-107",
+    "id": "107",
     "group": "Oops",
     "topic": "Oops",
     "priority": "must",
     "question": "Why interface allowed for multiple inheritance?"
   },
   {
-    "id": "java-basics-108",
+    "id": "108",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the Java Collections Framework?"
   },
   {
-    "id": "java-basics-109",
+    "id": "109",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What are the main interfaces in the Collections Framework?"
   },
   {
-    "id": "java-basics-110",
+    "id": "110",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between List, Set, and Queue?"
   },
   {
-    "id": "java-basics-111",
+    "id": "111",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between a collection and a data structure?"
   },
   {
-    "id": "java-basics-112",
+    "id": "112",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why use it instead of arrays?"
   },
   {
-    "id": "java-basics-113",
+    "id": "113",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Can we change the size of an array after creation?"
   },
   {
-    "id": "java-basics-114",
+    "id": "114",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Which is faster: an array or an ArrayList?"
   },
   {
-    "id": "java-basics-115",
+    "id": "115",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Explain the Collection hierarchy."
   },
   {
-    "id": "java-basics-116",
+    "id": "116",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why does Map not extend Collection?"
   },
   {
-    "id": "java-basics-117",
+    "id": "117",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between Collection and Collections?"
   },
   {
-    "id": "java-basics-118",
+    "id": "118",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does the for-each loop work internally with Iterable and Iterator?"
   },
   {
-    "id": "java-basics-119",
+    "id": "119",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between Iterable and Iterator?"
   },
   {
-    "id": "java-basics-120",
+    "id": "120",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Can we use a for-each loop with an array?"
   },
   {
-    "id": "java-basics-121",
+    "id": "121",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between Iterator and ListIterator?"
   },
   {
-    "id": "java-basics-122",
+    "id": "122",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why does modifying a collection during iteration cause ConcurrentModificationException?"
   },
   {
-    "id": "java-basics-123",
+    "id": "123",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why does ConcurrentModificationException occur?"
   },
   {
-    "id": "java-basics-124",
+    "id": "124",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How do you safely remove elements while iterating?"
   },
   {
-    "id": "java-basics-125",
+    "id": "125",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is a fail-fast iterator?"
   },
   {
-    "id": "java-basics-126",
+    "id": "126",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is a fail-safe iterator?"
   },
   {
-    "id": "java-basics-127",
+    "id": "127",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between fail-fast and fail-safe iterators?"
   },
   {
-    "id": "java-basics-128",
+    "id": "128",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Which collections provide fail-fast iterators?"
   },
   {
-    "id": "java-basics-129",
+    "id": "129",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is CopyOnWriteArrayList?"
   },
   {
-    "id": "java-basics-130",
+    "id": "130",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between ArrayList and CopyOnWriteArrayList?"
   },
   {
-    "id": "java-basics-131",
+    "id": "131",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does ArrayList work internally, and how does it resize?"
   },
   {
-    "id": "java-basics-132",
+    "id": "132",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between ArrayList and LinkedList, and when would you use each?"
   },
   {
-    "id": "java-basics-133",
+    "id": "133",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why are Vector, Stack, and Hashtable considered legacy, and what should replace them?"
   },
   {
-    "id": "java-basics-134",
+    "id": "134",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between list.remove(int index) and list.remove(Object o)?"
   },
   {
-    "id": "java-basics-135",
+    "id": "135",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What does Arrays.asList() return, and why does add() on it throw UnsupportedOperationException?"
   },
   {
-    "id": "java-basics-136",
+    "id": "136",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does HashSet ensure uniqueness?"
   },
   {
-    "id": "java-basics-137",
+    "id": "137",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between HashSet, LinkedHashSet, and TreeSet?"
   },
   {
-    "id": "java-basics-138",
+    "id": "138",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does HashMap work internally for put() and get()?"
   },
   {
-    "id": "java-basics-139",
+    "id": "139",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is a hash collision, and how does HashMap handle it (including treeification in Java 8)?"
   },
   {
-    "id": "java-basics-140",
+    "id": "140",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What must a custom class implement to be used safely as a HashMap key?"
   },
   {
-    "id": "java-basics-141",
+    "id": "141",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between HashMap and Hashtable?"
   },
   {
-    "id": "java-basics-142",
+    "id": "142",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is ConcurrentHashMap?"
   },
   {
-    "id": "java-basics-143",
+    "id": "143",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between HashMap, LinkedHashMap, and TreeMap?"
   },
   {
-    "id": "java-basics-144",
+    "id": "144",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between Comparable and Comparator?"
   },
   {
-    "id": "java-basics-145",
+    "id": "145",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How do you sort a list of objects by multiple fields?"
   },
   {
-    "id": "java-basics-146",
+    "id": "146",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does PriorityQueue work, and how do you create a max-heap with it?"
   },
   {
-    "id": "java-basics-147",
+    "id": "147",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is Max-Heap and Min-Heap?"
   },
   {
-    "id": "java-basics-148",
+    "id": "148",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why is ArrayDeque used?"
   },
   {
-    "id": "java-basics-149",
+    "id": "149",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Which collections allow null elements or keys, and which do not?"
   },
   {
-    "id": "java-basics-150",
+    "id": "150",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Why do we use generics with collections, and what is wrong with raw types?"
   },
   {
-    "id": "java-basics-151",
+    "id": "151",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What do ? extends T and ? super T mean in generics, and when do you use each?"
   },
   {
-    "id": "java-basics-152",
+    "id": "152",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does TreeSet detect duplicates, and how is that different from HashSet?"
   },
   {
-    "id": "java-basics-153",
+    "id": "153",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between add/remove/element and offer/poll/peek in Queue?"
   },
   {
-    "id": "java-basics-154",
+    "id": "154",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How would you remove duplicates from a list while preserving insertion order?"
   },
   {
-    "id": "java-basics-155",
+    "id": "155",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the contract between equals() and hashCode()?"
   },
   {
-    "id": "java-basics-156",
+    "id": "156",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What happens if we override equals() but not hashCode()?"
   },
   {
-    "id": "java-basics-157",
+    "id": "157",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What are the initial capacity and load factor of a HashMap?"
   },
   {
-    "id": "java-basics-158",
+    "id": "158",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is load factor?"
   },
   {
-    "id": "java-basics-159",
+    "id": "159",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "When does HashMap resize its internal array?"
   },
   {
-    "id": "java-basics-160",
+    "id": "160",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "Can we change load factor?"
   },
   {
-    "id": "java-basics-161",
+    "id": "161",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "What is the difference between ArrayDeque and Stack?"
   },
   {
-    "id": "java-basics-162",
+    "id": "162",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How can we implement an LRU cache using LinkedHashMap?"
   },
   {
-    "id": "java-basics-163",
+    "id": "163",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How can we sort a Map by keys and values?"
   },
   {
-    "id": "java-basics-164",
+    "id": "164",
     "group": "Collection Framework",
     "topic": "Collection Framework",
     "priority": "must",
     "question": "How does LinkedHashMap maintain insertion order?"
   },
   {
-    "id": "java-basics-165",
+    "id": "165",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What are exceptions?"
   },
   {
-    "id": "java-basics-166",
+    "id": "166",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What do you mean by exception handling?"
   },
   {
-    "id": "java-basics-167",
+    "id": "167",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "Explain the Java exception hierarchy."
   },
   {
-    "id": "java-basics-168",
+    "id": "168",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is the difference between Exception and Error?"
   },
   {
-    "id": "java-basics-169",
+    "id": "169",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "Should you catch errors like StackOverflowError or OutOfMemoryError?"
   },
   {
-    "id": "java-basics-170",
+    "id": "170",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is the difference between checked and unchecked exceptions?"
   },
   {
-    "id": "java-basics-171",
+    "id": "171",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "How does the try-catch-finally flow work?"
   },
   {
-    "id": "java-basics-172",
+    "id": "172",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "Can you have try without catch?"
   },
   {
-    "id": "java-basics-173",
+    "id": "173",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "Does the finally block always execute? In which cases does it not?"
   },
   {
-    "id": "java-basics-174",
+    "id": "174",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What does a method return if both the try block and the finally block contain a return statement?"
   },
   {
-    "id": "java-basics-175",
+    "id": "175",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "Why must specific catch blocks come before general ones?"
   },
   {
-    "id": "java-basics-176",
+    "id": "176",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is multi-catch (Java 7+)?"
   },
   {
-    "id": "java-basics-177",
+    "id": "177",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is the difference between throw and throws?"
   },
   {
-    "id": "java-basics-178",
+    "id": "178",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "How do you create a custom exception?"
   },
   {
-    "id": "java-basics-179",
+    "id": "179",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is try-with-resources, and how does it work with AutoCloseable?"
   },
   {
-    "id": "java-basics-180",
+    "id": "180",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "In what order are resources closed?"
   },
   {
-    "id": "java-basics-181",
+    "id": "181",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "How does an exception propagate up the call stack if it is not caught?"
   },
   {
-    "id": "java-basics-182",
+    "id": "182",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What are the common causes of NullPointerException, and how do you prevent it?"
   },
   {
-    "id": "java-basics-183",
+    "id": "183",
     "group": "Exception Handling",
     "topic": "Exception Handling",
     "priority": "must",
     "question": "What is InterruptedException, and how should we handle it properly?"
   },
   {
-    "id": "java-basics-184",
+    "id": "184",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is multithreading?"
   },
   {
-    "id": "java-basics-185",
+    "id": "185",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is a thread?"
   },
   {
-    "id": "java-basics-186",
+    "id": "186",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Why is it needed in real applications?"
   },
   {
-    "id": "java-basics-187",
+    "id": "187",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between a process and a thread?"
   },
   {
-    "id": "java-basics-188",
+    "id": "188",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What are the ways to create a thread in Java?"
   },
   {
-    "id": "java-basics-189",
+    "id": "189",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Why is Runnable preferred over extending Thread?"
   },
   {
-    "id": "java-basics-190",
+    "id": "190",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between start() and run()?"
   },
   {
-    "id": "java-basics-191",
+    "id": "191",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Can we call run() directly without calling start()?"
   },
   {
-    "id": "java-basics-192",
+    "id": "192",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Can we restart a thread after it has completed?"
   },
   {
-    "id": "java-basics-193",
+    "id": "193",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What happens if two threads access the same shared variable at the same time?"
   },
   {
-    "id": "java-basics-194",
+    "id": "194",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is thread safety, and how do you achieve it?"
   },
   {
-    "id": "java-basics-195",
+    "id": "195",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Explain the thread lifecycle and its states."
   },
   {
-    "id": "java-basics-196",
+    "id": "196",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is join()?"
   },
   {
-    "id": "java-basics-197",
+    "id": "197",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is sleep()?"
   },
   {
-    "id": "java-basics-198",
+    "id": "198",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is a daemon thread, and when would you use one?"
   },
   {
-    "id": "java-basics-199",
+    "id": "199",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the Producer-Consumer problem?"
   },
   {
-    "id": "java-basics-200",
+    "id": "200",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is memory visibility problem?"
   },
   {
-    "id": "java-basics-201",
+    "id": "201",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is volatile keyword?"
   },
   {
-    "id": "java-basics-202",
+    "id": "202",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the critical section?"
   },
   {
-    "id": "java-basics-203",
+    "id": "203",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is context switching?"
   },
   {
-    "id": "java-basics-204",
+    "id": "204",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is monitor lock?"
   },
   {
-    "id": "java-basics-205",
+    "id": "205",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is wait()?"
   },
   {
-    "id": "java-basics-206",
+    "id": "206",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between notify() and notifyAll()?"
   },
   {
-    "id": "java-basics-207",
+    "id": "207",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is thread starvation?"
   },
   {
-    "id": "java-basics-208",
+    "id": "208",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is Lock interface?"
   },
   {
-    "id": "java-basics-209",
+    "id": "209",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is ReentrantLock?"
   },
   {
-    "id": "java-basics-210",
+    "id": "210",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between synchronized and ReentrantLock, and when would you use ReentrantLock?"
   },
   {
-    "id": "java-basics-211",
+    "id": "211",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is ReadWriteLock?"
   },
   {
-    "id": "java-basics-212",
+    "id": "212",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "When would you use a ReadWriteLock?"
   },
   {
-    "id": "java-basics-213",
+    "id": "213",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is a race condition?"
   },
   {
-    "id": "java-basics-214",
+    "id": "214",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is Executor framework?"
   },
   {
-    "id": "java-basics-215",
+    "id": "215",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is ExecutorService?"
   },
   {
-    "id": "java-basics-216",
+    "id": "216",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is thread pool?"
   },
   {
-    "id": "java-basics-217",
+    "id": "217",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between Runnable and Callable?"
   },
   {
-    "id": "java-basics-218",
+    "id": "218",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is Future?"
   },
   {
-    "id": "java-basics-219",
+    "id": "219",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What types of pools does Executors provide?"
   },
   {
-    "id": "java-basics-220",
+    "id": "220",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between shutdown() and shutdownNow()?"
   },
   {
-    "id": "java-basics-221",
+    "id": "221",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "How does the synchronized keyword work?"
   },
   {
-    "id": "java-basics-222",
+    "id": "222",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between a synchronized method, a block, and a static synchronized method?"
   },
   {
-    "id": "java-basics-223",
+    "id": "223",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "Why must wait(), notify(), and notifyAll() be called inside a synchronized context?"
   },
   {
-    "id": "java-basics-224",
+    "id": "224",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between execute() and submit()?"
   },
   {
-    "id": "java-basics-225",
+    "id": "225",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What happens when you submit a task to an ExecutorService after calling shutdown()?"
   },
   {
-    "id": "java-basics-226",
+    "id": "226",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "How do you stop a running thread safely using interrupt()?"
   },
   {
-    "id": "java-basics-227",
+    "id": "227",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What happens if you forget to call unlock() in ReentrantLock?"
   },
   {
-    "id": "java-basics-228",
+    "id": "228",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What are atomic classes?"
   },
   {
-    "id": "java-basics-229",
+    "id": "229",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is a deadlock, how can it occur, and how do you prevent it?"
   },
   {
-    "id": "java-basics-230",
+    "id": "230",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between visibility and atomicity?"
   },
   {
-    "id": "java-basics-231",
+    "id": "231",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is CompletableFuture?"
   },
   {
-    "id": "java-basics-232",
+    "id": "232",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What are the limitations of Future, and how does CompletableFuture solve them?"
   },
   {
-    "id": "java-basics-233",
+    "id": "233",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between thenApply() and thenAccept()?"
   },
   {
-    "id": "java-basics-234",
+    "id": "234",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between supplyAsync() and runAsync()?"
   },
   {
-    "id": "java-basics-235",
+    "id": "235",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is ThreadLocal, and where is it used?"
   },
   {
-    "id": "java-basics-236",
+    "id": "236",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What are virtual threads (Java 21), and how do they differ from platform threads?"
   },
   {
-    "id": "java-basics-237",
+    "id": "237",
     "group": "Multithreading",
     "topic": "Multithreading",
     "priority": "must",
     "question": "What is the difference between concurrency and parallelism?"
   },
   {
-    "id": "java-basics-238",
+    "id": "238",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is a functional interface?"
   },
   {
-    "id": "java-basics-239",
+    "id": "239",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the purpose of @FunctionalInterface?"
   },
   {
-    "id": "java-basics-240",
+    "id": "240",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are Predicate, Function, Consumer, and Supplier, and when do you use each?"
   },
   {
-    "id": "java-basics-241",
+    "id": "241",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is a lambda expression?"
   },
   {
-    "id": "java-basics-242",
+    "id": "242",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "Why must local variables used inside a lambda be effectively final?"
   },
   {
-    "id": "java-basics-243",
+    "id": "243",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are method references, and what are their four types?"
   },
   {
-    "id": "java-basics-244",
+    "id": "244",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "Why were default methods introduced in interfaces in Java 8?"
   },
   {
-    "id": "java-basics-245",
+    "id": "245",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the Java 8+ Features?"
   },
   {
-    "id": "java-basics-246",
+    "id": "246",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between intermediate and terminal operations?"
   },
   {
-    "id": "java-basics-247",
+    "id": "247",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is lazy evaluation in streams?"
   },
   {
-    "id": "java-basics-248",
+    "id": "248",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between map() and flatMap()?"
   },
   {
-    "id": "java-basics-249",
+    "id": "249",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is reduce()?"
   },
   {
-    "id": "java-basics-250",
+    "id": "250",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between Collectors.groupingBy() and Collectors.partitioningBy()?"
   },
   {
-    "id": "java-basics-251",
+    "id": "251",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are parallel streams, and when should you avoid them?"
   },
   {
-    "id": "java-basics-252",
+    "id": "252",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is Java 8+ Features?"
   },
   {
-    "id": "java-basics-253",
+    "id": "253",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between Java 8+ Features.of() and Java 8+ Features.ofNullable()?"
   },
   {
-    "id": "java-basics-254",
+    "id": "254",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between orElse() and orElseGet()?"
   },
   {
-    "id": "java-basics-255",
+    "id": "255",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are records, and when would you use them?"
   },
   {
-    "id": "java-basics-256",
+    "id": "256",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "How do you handle checked exceptions inside a lambda expression?"
   },
   {
-    "id": "java-basics-257",
+    "id": "257",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the var keyword, and what are its restrictions?"
   },
   {
-    "id": "java-basics-258",
+    "id": "258",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are sealed classes, and what problem do they solve?"
   },
   {
-    "id": "java-basics-259",
+    "id": "259",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are the major features added to Java after Java 8 (up to Java 17)?"
   },
   {
-    "id": "java-basics-260",
+    "id": "260",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "Can a functional interface have default and static methods?"
   },
   {
-    "id": "java-basics-261",
+    "id": "261",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between a lambda expression and an anonymous inner class?"
   },
   {
-    "id": "java-basics-262",
+    "id": "262",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between a method reference and a lambda expression?"
   },
   {
-    "id": "java-basics-263",
+    "id": "263",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "Can we reuse a Stream after performing a terminal operation?"
   },
   {
-    "id": "java-basics-264",
+    "id": "264",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between findFirst() and findAny()?"
   },
   {
-    "id": "java-basics-265",
+    "id": "265",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between filter() and map()?"
   },
   {
-    "id": "java-basics-266",
+    "id": "266",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between forEach() and forEachOrdered()?"
   },
   {
-    "id": "java-basics-267",
+    "id": "267",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between limit() and skip()?"
   },
   {
-    "id": "java-basics-268",
+    "id": "268",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is the difference between isPresent() and ifPresent() in Java 8+ Features?"
   },
   {
-    "id": "java-basics-269",
+    "id": "269",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are private methods in interfaces, introduced in Java 9?"
   },
   {
-    "id": "java-basics-270",
+    "id": "270",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are factory methods for creating immutable collections, introduced in Java 9?"
   },
   {
-    "id": "java-basics-271",
+    "id": "271",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are text blocks, introduced in Java 15?"
   },
   {
-    "id": "java-basics-272",
+    "id": "272",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What are switch expressions, introduced in Java 14?"
   },
   {
-    "id": "java-basics-273",
+    "id": "273",
     "group": "Java 8+ Features",
     "topic": "Java 8+ Features",
     "priority": "must",
     "question": "What is pattern matching for instanceof, introduced in Java 16?"
   },
   {
-    "id": "java-basics-274",
+    "id": "274",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is memory management in Java?"
   },
   {
-    "id": "java-basics-275",
+    "id": "275",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What are the JVM memory areas?"
   },
   {
-    "id": "java-basics-276",
+    "id": "276",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is a class loader?"
   },
   {
-    "id": "java-basics-277",
+    "id": "277",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What are the types of class loaders?"
   },
   {
-    "id": "java-basics-278",
+    "id": "278",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is heap memory?"
   },
   {
-    "id": "java-basics-279",
+    "id": "279",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "How does heap memory work?"
   },
   {
-    "id": "java-basics-280",
+    "id": "280",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is the young generation?"
   },
   {
-    "id": "java-basics-281",
+    "id": "281",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is the old generation?"
   },
   {
-    "id": "java-basics-282",
+    "id": "282",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is stack memory?"
   },
   {
-    "id": "java-basics-283",
+    "id": "283",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "How does stack memory work?"
   },
   {
-    "id": "java-basics-284",
+    "id": "284",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is the difference between stack and heap memory?"
   },
   {
-    "id": "java-basics-285",
+    "id": "285",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is Metaspace?"
   },
   {
-    "id": "java-basics-286",
+    "id": "286",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is the String pool?"
   },
   {
-    "id": "java-basics-287",
+    "id": "287",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is garbage collection?"
   },
   {
-    "id": "java-basics-288",
+    "id": "288",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "How does garbage collection work?"
   },
   {
-    "id": "java-basics-289",
+    "id": "289",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is a memory leak in Java?"
   },
   {
-    "id": "java-basics-290",
+    "id": "290",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is OutOfMemoryError?"
   },
   {
-    "id": "java-basics-291",
+    "id": "291",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is StackOverflowError?"
   },
   {
-    "id": "java-basics-292",
+    "id": "292",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "Can we force garbage collection?"
   },
   {
-    "id": "java-basics-293",
+    "id": "293",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is the finalize() method?"
   },
   {
-    "id": "java-basics-294",
+    "id": "294",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is Method Area?"
   },
   {
-    "id": "java-basics-295",
+    "id": "295",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is PC Register?"
   },
   {
-    "id": "java-basics-296",
+    "id": "296",
     "group": "Java Memory Management",
     "topic": "Java Memory Management",
     "priority": "must",
     "question": "What is Native Method Stack?"
+  },
+  {
+    "id": "297",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between a client and a server?"
+  },
+  {
+    "id": "298",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is HTTP? What is the difference between HTTP and HTTPS?"
+  },
+  {
+    "id": "299",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What does \"HTTP is stateless\" mean?"
+  },
+  {
+    "id": "300",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are the main parts of an HTTP request and an HTTP response?"
+  },
+  {
+    "id": "301",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "PUT vs PATCH? (And when do you use GET, POST and DELETE?)"
+  },
+  {
+    "id": "302",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Path variable vs query parameter vs request body?"
+  },
+  {
+    "id": "303",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are HTTP status codes?"
+  },
+  {
+    "id": "304",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is REST API?"
+  },
+  {
+    "id": "305",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is an API?"
+  },
+  {
+    "id": "306",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JSON? Why is it used?"
+  },
+  {
+    "id": "307",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between an IP address and a port number?"
+  },
+  {
+    "id": "308",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is DNS and how does it work?"
+  },
+  {
+    "id": "309",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring Initializr?"
+  },
+  {
+    "id": "310",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between JAR and WAR packaging?"
+  },
+  {
+    "id": "311",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a dependency? How are dependencies managed in a Spring Boot project?"
+  },
+  {
+    "id": "312",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is embedded Tomcat?"
+  },
+  {
+    "id": "313",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a fat JAR, and why does Spring Boot use it?"
+  },
+  {
+    "id": "314",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the classpath?"
+  },
+  {
+    "id": "315",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Maven and why do we need it?"
+  },
+  {
+    "id": "316",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Maven vs Gradle?"
+  },
+  {
+    "id": "317",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is pom.xml?"
+  },
+  {
+    "id": "318",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a starter dependency?"
+  },
+  {
+    "id": "319",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are transitive dependencies?"
+  },
+  {
+    "id": "320",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Where does Maven download dependencies from?"
+  },
+  {
+    "id": "321",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is tight coupling?"
+  },
+  {
+    "id": "322",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Dependency Injection?"
+  },
+  {
+    "id": "323",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is IOC? What is the relationship between IoC and DI?"
+  },
+  {
+    "id": "324",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are the types of DI? which is better and why?"
+  },
+  {
+    "id": "325",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the Spring IoC Container? What is ApplicationContext?"
+  },
+  {
+    "id": "326",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "ApplicationContext vs BeanFactory"
+  },
+  {
+    "id": "327",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a Spring bean?"
+  },
+  {
+    "id": "328",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is autowiring? How does Spring inject a dependency into a bean?"
+  },
+  {
+    "id": "329",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is bean scope? What is the default scope?"
+  },
+  {
+    "id": "330",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What do @Configuration and @ComponentScan do?"
+  },
+  {
+    "id": "331",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@Component vs @Bean: when do you use each?"
+  },
+  {
+    "id": "332",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a BeanDefinition?"
+  },
+  {
+    "id": "333",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What happens if multiple beans of the same type exist? How do @Primary and @Qualifier help, and which one wins?"
+  },
+  {
+    "id": "334",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How does Auto-configuration work?"
+  },
+  {
+    "id": "335",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are request, session and application scopes? Where can they be used?"
+  },
+  {
+    "id": "336",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Eager vs lazy initialization. How do you make the whole application lazy?"
+  },
+  {
+    "id": "337",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Explain the Spring bean lifecycle."
+  },
+  {
+    "id": "338",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are @PostConstruct and @PreDestroy? Are destroy callbacks called for prototype beans?"
+  },
+  {
+    "id": "339",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring Boot?"
+  },
+  {
+    "id": "340",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What does SpringApplication.run() do?"
+  },
+  {
+    "id": "341",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What does @SpringBootApplication contain?"
+  },
+  {
+    "id": "342",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is externalized configuration, and why do we need it?"
+  },
+  {
+    "id": "343",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "application.properties vs application.yml?"
+  },
+  {
+    "id": "344",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "If the same property is defined in multiple places, which one wins?"
+  },
+  {
+    "id": "345",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are profiles?"
+  },
+  {
+    "id": "346",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@Value vs @ConfigurationProperties: when do you use which?"
+  },
+  {
+    "id": "347",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "CommandLineRunner vs ApplicationRunner?"
+  },
+  {
+    "id": "348",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a Servlet? Why do we need it instead of handling raw HTTP with ServerSocket?"
+  },
+  {
+    "id": "349",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a Servlet Container?"
+  },
+  {
+    "id": "350",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "External Tomcat vs embedded Tomcat: what is the difference, and why does Spring Boot use embedded Tomcat?"
+  },
+  {
+    "id": "351",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring MVC?"
+  },
+  {
+    "id": "352",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is DispatcherServlet? and how does it get registered in Spring Boot?"
+  },
+  {
+    "id": "353",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Explain the request flow in Spring MVC."
+  },
+  {
+    "id": "354",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the role of HandlerMapping, HandlerAdapter and ViewResolver?"
+  },
+  {
+    "id": "355",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@Controller vs @RestController?"
+  },
+  {
+    "id": "356",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@Component vs @Service vs @Repository: what is the difference?"
+  },
+  {
+    "id": "357",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@PathVariable vs @RequestParam vs @RequestBody?"
+  },
+  {
+    "id": "358",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the role of Jackson in a Spring Boot REST API?"
+  },
+  {
+    "id": "359",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is an Entity? What does @Entity do?"
+  },
+  {
+    "id": "360",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a DTO? Why do we use it?"
+  },
+  {
+    "id": "361",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is ResponseEntity? Why use it instead of returning the object directly?"
+  },
+  {
+    "id": "362",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is global exception handling?"
+  },
+  {
+    "id": "363",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@ControllerAdvice vs @RestControllerAdvice?"
+  },
+  {
+    "id": "364",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a custom exception? Why do we extend RuntimeException and not Exception?"
+  },
+  {
+    "id": "365",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a Filter? Why do we use Filters, and what are cross-cutting concerns?"
+  },
+  {
+    "id": "366",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Where does a Filter sit in the request flow?"
+  },
+  {
+    "id": "367",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is an Interceptor?"
+  },
+  {
+    "id": "368",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Filter vs Interceptor: what is the difference, and when do you use which?"
+  },
+  {
+    "id": "369",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How do you create and register an interceptor? (HandlerInterceptor, WebMvcConfigurer, addInterceptors())"
+  },
+  {
+    "id": "370",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring AOP?"
+  },
+  {
+    "id": "371",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are the types of advice?"
+  },
+  {
+    "id": "372",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@After vs @AfterReturning: what is the difference?"
+  },
+  {
+    "id": "373",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JoinPoint and ProceedingJoinPoint?"
+  },
+  {
+    "id": "374",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a pointcut expression?"
+  },
+  {
+    "id": "375",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is an annotation? How do you create a custom annotation?"
+  },
+  {
+    "id": "376",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are meta-annotations?"
+  },
+  {
+    "id": "377",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a marker annotation? How is it different from an annotation?"
+  },
+  {
+    "id": "378",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JDBC? What is the difference between the JDBC API and a JDBC driver?"
+  },
+  {
+    "id": "379",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How does a Java application connect to MySQL?"
+  },
+  {
+    "id": "380",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is connection pooling? and what is the default pool in Spring Boot?"
+  },
+  {
+    "id": "381",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring JDBC?"
+  },
+  {
+    "id": "382",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is ORM? What are the responsibilities of an ORM framework?"
+  },
+  {
+    "id": "383",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Hibernate?"
+  },
+  {
+    "id": "384",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JPA? What is the difference between JPA and Hibernate?"
+  },
+  {
+    "id": "385",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are @Entity, @Id, EntityManager and EntityManagerFactory?"
+  },
+  {
+    "id": "386",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between Spring ORM and Spring Data JPA?"
+  },
+  {
+    "id": "387",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a persistence context? What is the first-level cache?"
+  },
+  {
+    "id": "388",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is dirty checking? How does Hibernate detect a change and run an UPDATE without you calling update()?"
+  },
+  {
+    "id": "389",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a transaction?"
+  },
+  {
+    "id": "390",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How does @Transactional work?"
+  },
+  {
+    "id": "391",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "When does Spring roll back a transaction by default?"
+  },
+  {
+    "id": "392",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is @PersistenceContext?"
+  },
+  {
+    "id": "393",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Explain @OneToOne @OneToMany, @ManyToOne and @ManyToMany."
+  },
+  {
+    "id": "394",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the owning side vs the inverse side of a relationship?"
+  },
+  {
+    "id": "395",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What does mappedBy do?"
+  },
+  {
+    "id": "396",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between Unidirectional and bidirectional relationship?"
+  },
+  {
+    "id": "397",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is cascade in JPA?"
+  },
+  {
+    "id": "398",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between LAZY vs EAGER?"
+  },
+  {
+    "id": "399",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the default fetch type for @OneToMany, @ManyToMany, @ManyToOne and @OneToOne? Why are they different?"
+  },
+  {
+    "id": "400",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the N+1 problem?"
+  },
+  {
+    "id": "401",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring Data JPA? What problem does it solve?"
+  },
+  {
+    "id": "402",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a repository proxy?"
+  },
+  {
+    "id": "403",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the repository hierarchy?"
+  },
+  {
+    "id": "404",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is query derivation?"
+  },
+  {
+    "id": "405",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is pagination and sorting?"
+  },
+  {
+    "id": "406",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is Spring Security, and what happens when you just add its dependency?"
+  },
+  {
+    "id": "407",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is authentication vs authorization? Which one happens first?"
+  },
+  {
+    "id": "408",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the Authentication object? What is the difference between its two stages?"
+  },
+  {
+    "id": "409",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are SecurityContextHolder and SecurityContext?"
+  },
+  {
+    "id": "410",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Stateful vs stateless authentication: what is the difference, and when do you use which?"
+  },
+  {
+    "id": "411",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "JWT vs opaque token: what is the difference?"
+  },
+  {
+    "id": "412",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a bearer token?"
+  },
+  {
+    "id": "413",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is UserDetails? Why does Spring Security need it, and what does it contain?"
+  },
+  {
+    "id": "414",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is UserDetailsService?"
+  },
+  {
+    "id": "415",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How do you configure security in modern Spring Boot?"
+  },
+  {
+    "id": "416",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Why is PasswordEncoder required, and which one should you use?"
+  },
+  {
+    "id": "417",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is CSRF, and when should you disable it?"
+  },
+  {
+    "id": "418",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a salt?"
+  },
+  {
+    "id": "419",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is SecurityFilterChain?"
+  },
+  {
+    "id": "420",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Explain the flow of a login request in Spring Security."
+  },
+  {
+    "id": "421",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Role vs authority: what is the difference?"
+  },
+  {
+    "id": "422",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JWT? What does a JWT contain?"
+  },
+  {
+    "id": "423",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Where do you store the JWT on the client, and what are the risks?"
+  },
+  {
+    "id": "424",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a signature in JWT?"
+  },
+  {
+    "id": "425",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is OAuth 2.0?"
+  },
+  {
+    "id": "426",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "OAuth 2.0 vs OpenID Connect: what is the difference?"
+  },
+  {
+    "id": "427",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Access token vs ID token vs refresh token: what is the difference, and who uses each one?"
+  },
+  {
+    "id": "428",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How does JWT authentication work on every request?"
+  },
+  {
+    "id": "429",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is JUnit?"
+  },
+  {
+    "id": "430",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Unit test vs integration test: what is the difference?"
+  },
+  {
+    "id": "431",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are test doubles?"
+  },
+  {
+    "id": "432",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Stubbing vs assertion vs verification: what is the difference?"
+  },
+  {
+    "id": "433",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How do you unit test a service layer using Mockito? Why do we mock the repository?"
+  },
+  {
+    "id": "434",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is @WebMvcTest?"
+  },
+  {
+    "id": "435",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is MockMvc?"
+  },
+  {
+    "id": "436",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "@Mock vs @MockitoBean vs @WithMockUser: What is the difference?"
+  },
+  {
+    "id": "437",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is a WebSocket? How is it different from HTTP?"
+  },
+  {
+    "id": "438",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "Why did you use WebSocket and not normal REST APIs for chat?"
+  },
+  {
+    "id": "439",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How does the WebSocket connection start?"
+  },
+  {
+    "id": "440",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is full-duplex communication?"
+  },
+  {
+    "id": "441",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What are the advantages of WebSocket?"
+  },
+  {
+    "id": "442",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How did you implement WebSocket in Spring Boot?"
+  },
+  {
+    "id": "443",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is STOMP?"
+  },
+  {
+    "id": "444",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How do you send a message to one particular user, and how do you send to a group?"
+  },
+  {
+    "id": "445",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How do you know who is online or offline?"
+  },
+  {
+    "id": "446",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is SMTP?"
+  },
+  {
+    "id": "447",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "How did you send emails in Spring Boot?"
+  },
+  {
+    "id": "448",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is the difference between SimpleMailMessage and MimeMessage? When do you use MimeMessageHelper?"
+  },
+  {
+    "id": "449",
+    "group": "Spring Boot and Backend",
+    "topic": "Spring Boot and Backend",
+    "priority": "must",
+    "question": "What is CORS, and how do you configure it in Spring Boot?"
   }
 ]

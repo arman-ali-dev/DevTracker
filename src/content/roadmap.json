@@ -54,10 +54,6 @@
           {
             "id": "p1-fund-012",
             "title": "Generics basics"
-          },
-          {
-            "id": "p1-fund-013",
-            "title": "Scanner class"
           }
         ]
       },
@@ -124,8 +120,38 @@
         ]
       },
       {
+        "id": "p1-dp",
+        "title": "Design Principles and Patterns",
+        "items": [
+          {
+            "id": "p1-dp-001",
+            "title": "SOLID Principles"
+          },
+          {
+            "id": "p1-dp-002",
+            "title": "Singleton"
+          },
+          {
+            "id": "p1-dp-003",
+            "title": "Factory"
+          },
+          {
+            "id": "p1-dp-004",
+            "title": "Builder"
+          },
+          {
+            "id": "p1-dp-005",
+            "title": "Strategy"
+          },
+          {
+            "id": "p1-dp-006",
+            "title": "Observer"
+          }
+        ]
+      },
+      {
         "id": "p1-coll",
-        "title": "Collections",
+        "title": "Collections Framework",
         "items": [
           {
             "id": "p1-coll-001",
@@ -306,36 +332,12 @@
             "title": "var Keyword"
           },
           {
-            "id": "p1-j8-009",
-            "title": "Immutable Collections"
-          },
-          {
-            "id": "p1-j8-010",
-            "title": "String Methods"
-          },
-          {
             "id": "p1-j8-011",
             "title": "Switch Expressions"
           },
           {
             "id": "p1-j8-012",
             "title": "Records"
-          },
-          {
-            "id": "p1-j8-013",
-            "title": "Sealed Classes"
-          },
-          {
-            "id": "p1-j8-014",
-            "title": "Stream API Improvements"
-          },
-          {
-            "id": "p1-j8-015",
-            "title": "Pattern Matching"
-          },
-          {
-            "id": "p1-j8-016",
-            "title": "Text Blocks"
           }
         ]
       },
@@ -376,36 +378,123 @@
     "title": "DSA in Java",
     "sections": [
       {
+        "id": "p2-basic",
+        "title": "Basics",
+        "items": [
+          {
+            "id": "p2-basic-001",
+            "title": "Time and Space Complexity (Big O)"
+          },
+          {
+            "id": "p2-basic-002",
+            "title": "Recursion basics"
+          }
+        ]
+      },
+      {
         "id": "p2-arr",
         "title": "Arrays and Strings",
         "items": [
-          { "id": "p2-arr-001", "title": "Sliding window technique" },
-          { "id": "p2-arr-002", "title": "Two pointers approach" },
-          { "id": "p2-arr-003", "title": "Prefix sum" },
-          { "id": "p2-arr-004", "title": "Kadane's algorithm" }
+          {
+            "id": "p2-arr-002",
+            "title": "Two pointers approach"
+          },
+          {
+            "id": "p2-arr-001",
+            "title": "Sliding window technique"
+          },
+          {
+            "id": "p2-arr-003",
+            "title": "Prefix sum"
+          },
+          {
+            "id": "p2-arr-004",
+            "title": "Kadane's algorithm"
+          }
+        ]
+      },
+      {
+        "id": "p2-hash",
+        "title": "Hashing",
+        "items": [
+          {
+            "id": "p2-hash-001",
+            "title": "HashMap and HashSet for frequency counting"
+          },
+          {
+            "id": "p2-hash-002",
+            "title": "Two Sum using HashMap"
+          },
+          {
+            "id": "p2-hash-003",
+            "title": "Anagram and duplicate problems"
+          },
+          {
+            "id": "p2-hash-004",
+            "title": "Subarray sum using prefix sum and HashMap"
+          }
         ]
       },
       {
         "id": "p2-ll",
         "title": "Linked Lists",
         "items": [
-          { "id": "p2-ll-001", "title": "Reversal (iterative and recursive)" },
-          { "id": "p2-ll-002", "title": "Cycle detection (Floyd's algorithm)" },
-          { "id": "p2-ll-003", "title": "Merge sorted lists" },
-          { "id": "p2-ll-004", "title": "Find middle element" }
+          {
+            "id": "p2-ll-001",
+            "title": "Reversal (iterative and recursive)"
+          },
+          {
+            "id": "p2-ll-002",
+            "title": "Cycle detection (Floyd's algorithm)"
+          },
+          {
+            "id": "p2-ll-003",
+            "title": "Merge sorted lists"
+          },
+          {
+            "id": "p2-ll-004",
+            "title": "Find middle element"
+          }
         ]
       },
       {
         "id": "p2-sq",
         "title": "Stack and Queue",
         "items": [
-          { "id": "p2-sq-001", "title": "Monotonic stack problems" },
-          { "id": "p2-sq-002", "title": "BFS using Queue" },
+          {
+            "id": "p2-sq-001",
+            "title": "Monotonic stack problems"
+          },
+          {
+            "id": "p2-sq-002",
+            "title": "BFS using Queue"
+          },
           {
             "id": "p2-sq-003",
             "title": "Implement stack using queue and vice versa"
           },
-          { "id": "p2-sq-004", "title": "Next greater element" }
+          {
+            "id": "p2-sq-004",
+            "title": "Next greater element"
+          }
+        ]
+      },
+      {
+        "id": "p2-rec",
+        "title": "Recursion and Backtracking",
+        "items": [
+          {
+            "id": "p2-rec-001",
+            "title": "Subsets"
+          },
+          {
+            "id": "p2-rec-002",
+            "title": "Permutations"
+          },
+          {
+            "id": "p2-rec-003",
+            "title": "Combination Sum"
+          }
         ]
       },
       {
@@ -416,45 +505,72 @@
             "id": "p2-tree-001",
             "title": "Binary tree traversals: inorder, preorder, postorder, level order"
           },
-          { "id": "p2-tree-002", "title": "Binary Search Tree operations" },
-          { "id": "p2-tree-003", "title": "Height and diameter of tree" },
-          { "id": "p2-tree-004", "title": "Lowest Common Ancestor" }
+          {
+            "id": "p2-tree-002",
+            "title": "Binary Search Tree operations"
+          },
+          {
+            "id": "p2-tree-003",
+            "title": "Height and diameter of tree"
+          },
+          {
+            "id": "p2-tree-004",
+            "title": "Lowest Common Ancestor"
+          }
+        ]
+      },
+      {
+        "id": "p2-heap",
+        "title": "Heap",
+        "items": [
+          {
+            "id": "p2-heap-001",
+            "title": "PriorityQueue in Java"
+          },
+          {
+            "id": "p2-heap-002",
+            "title": "Kth largest / smallest element"
+          },
+          {
+            "id": "p2-heap-003",
+            "title": "Top K frequent elements"
+          }
         ]
       },
       {
         "id": "p2-graph",
         "title": "Graphs",
         "items": [
-          { "id": "p2-graph-001", "title": "BFS and DFS traversal" },
+          {
+            "id": "p2-graph-001",
+            "title": "BFS and DFS traversal"
+          },
           {
             "id": "p2-graph-002",
             "title": "Detect cycle in directed and undirected graph"
           },
-          { "id": "p2-graph-003", "title": "Topological sort" },
+          {
+            "id": "p2-graph-003",
+            "title": "Topological sort"
+          },
           {
             "id": "p2-graph-004",
-            "title": "Shortest path: Dijkstra, Bellman-Ford"
+            "title": "Shortest path: Dijkstra"
           }
-        ]
-      },
-      {
-        "id": "p2-dp",
-        "title": "Dynamic Programming",
-        "items": [
-          { "id": "p2-dp-001", "title": "Memoization vs Tabulation" },
-          { "id": "p2-dp-002", "title": "0/1 Knapsack" },
-          { "id": "p2-dp-003", "title": "Longest Common Subsequence" },
-          { "id": "p2-dp-004", "title": "Longest Increasing Subsequence" },
-          { "id": "p2-dp-005", "title": "Coin change problem" }
         ]
       },
       {
         "id": "p2-sort",
         "title": "Sorting and Searching",
         "items": [
-          { "id": "p2-sort-001", "title": "Binary search and its variations" },
-          { "id": "p2-sort-002", "title": "Merge sort and Quick sort" },
-          { "id": "p2-sort-003", "title": "Counting sort" }
+          {
+            "id": "p2-sort-001",
+            "title": "Binary search and its variations"
+          },
+          {
+            "id": "p2-sort-002",
+            "title": "Merge sort and Quick sort"
+          }
         ]
       }
     ]
@@ -467,7 +583,10 @@
         "id": "p3-web",
         "title": "Pre-Spring Essentials (Web Fundamentals + Maven)",
         "items": [
-          { "id": "p3-web-001", "title": "Client-Server architecture" },
+          {
+            "id": "p3-web-001",
+            "title": "Client-Server architecture"
+          },
           {
             "id": "p3-web-002",
             "title": "HTTP protocol basics: request-response cycle"
@@ -476,18 +595,30 @@
             "id": "p3-web-003",
             "title": "HTTP methods: GET, POST, PUT, PATCH, DELETE"
           },
-          { "id": "p3-web-004", "title": "HTTP status codes" },
+          {
+            "id": "p3-web-004",
+            "title": "HTTP status codes"
+          },
           {
             "id": "p3-web-005",
             "title": "Request and Response structure: headers, body, query params, path params"
           },
-          { "id": "p3-web-006", "title": "Statelessness of HTTP" },
-          { "id": "p3-web-007", "title": "JSON as a data exchange format" },
+          {
+            "id": "p3-web-006",
+            "title": "Statelessness of HTTP"
+          },
+          {
+            "id": "p3-web-007",
+            "title": "JSON as a data exchange format"
+          },
           {
             "id": "p3-web-008",
             "title": "What is an API and what makes it RESTful"
           },
-          { "id": "p3-web-009", "title": "Basics of Postman" },
+          {
+            "id": "p3-web-009",
+            "title": "Basics of Postman"
+          },
           {
             "id": "p3-web-010",
             "title": "Maven: project structure, pom.xml, dependencies, build lifecycle, plugins"
@@ -498,35 +629,67 @@
         "id": "p3-core",
         "title": "Spring Core",
         "items": [
-          { "id": "p3-core-001", "title": "Dependency Injection and IoC" },
-          { "id": "p3-core-002", "title": "Bean lifecycle" },
-          { "id": "p3-core-003", "title": "Beans and scopes" },
-          { "id": "p3-core-004", "title": "ApplicationContext vs BeanFactory" },
+          {
+            "id": "p3-core-001",
+            "title": "Dependency Injection and IoC"
+          },
+          {
+            "id": "p3-core-002",
+            "title": "Bean lifecycle"
+          },
+          {
+            "id": "p3-core-003",
+            "title": "Beans and scopes"
+          },
+          {
+            "id": "p3-core-004",
+            "title": "ApplicationContext vs BeanFactory"
+          },
           {
             "id": "p3-core-005",
             "title": "Stereotype annotations: @Component, @Service, @Repository, @Configuration, @Bean"
           },
-          { "id": "p3-core-006", "title": "Aspect-Oriented Programming (AOP)" }
+          {
+            "id": "p3-core-007",
+            "title": "@Primary and @Qualifier"
+          },
+          {
+            "id": "p3-core-006",
+            "title": "Aspect-Oriented Programming (AOP)"
+          }
         ]
       },
       {
         "id": "p3-boot",
         "title": "Spring Boot Essentials",
         "items": [
-          { "id": "p3-boot-001", "title": "Auto-configuration" },
+          {
+            "id": "p3-boot-001",
+            "title": "Auto-configuration"
+          },
           {
             "id": "p3-boot-002",
             "title": "application.properties / application.yml and profiles"
           },
-          { "id": "p3-boot-003", "title": "Starter dependencies" },
-          { "id": "p3-boot-004", "title": "Spring Boot Actuator" },
+          {
+            "id": "p3-boot-003",
+            "title": "Starter dependencies"
+          },
           {
             "id": "p3-boot-005",
             "title": "Externalized configuration: @Value and @ConfigurationProperties"
           },
           {
-            "id": "p3-boot-006",
-            "title": "Custom auto-configuration and conditional beans"
+            "id": "p3-boot-004",
+            "title": "Spring Boot Actuator"
+          },
+          {
+            "id": "p3-boot-007",
+            "title": "Logging (SLF4J, Logback, log levels, logging to file)"
+          },
+          {
+            "id": "p3-boot-008",
+            "title": "Lombok (@Getter, @Setter, @Data, @Builder, @RequiredArgsConstructor)"
           }
         ]
       },
@@ -534,12 +697,25 @@
         "id": "p3-mvc",
         "title": "Spring MVC Architecture",
         "items": [
-          { "id": "p3-mvc-001", "title": "DispatcherServlet request flow" },
-          { "id": "p3-mvc-002", "title": "@Controller vs @RestController" },
-          { "id": "p3-mvc-003", "title": "Controllers and request mapping" },
+          {
+            "id": "p3-mvc-001",
+            "title": "DispatcherServlet request flow"
+          },
+          {
+            "id": "p3-mvc-002",
+            "title": "@Controller vs @RestController"
+          },
+          {
+            "id": "p3-mvc-003",
+            "title": "Controllers and request mapping"
+          },
           {
             "id": "p3-mvc-004",
             "title": "@PathVariable, @RequestParam, @RequestBody, @ResponseBody"
+          },
+          {
+            "id": "p3-mvc-005",
+            "title": "Filters and Interceptors"
           }
         ]
       },
@@ -547,7 +723,10 @@
         "id": "p3-rest",
         "title": "REST API Development",
         "items": [
-          { "id": "p3-rest-001", "title": "DTO pattern" },
+          {
+            "id": "p3-rest-001",
+            "title": "DTO pattern"
+          },
           {
             "id": "p3-rest-002",
             "title": "Request validation with @Valid and Bean Validation"
@@ -556,265 +735,508 @@
             "id": "p3-rest-003",
             "title": "Global exception handling with @ControllerAdvice"
           },
-          { "id": "p3-rest-004", "title": "Pagination and sorting" },
+          {
+            "id": "p3-rest-004",
+            "title": "Pagination and sorting"
+          },
           {
             "id": "p3-rest-005",
             "title": "ResponseEntity and proper HTTP status codes"
           },
-          { "id": "p3-rest-006", "title": "API versioning strategies" },
-          { "id": "p3-rest-007", "title": "HATEOAS basics" }
+          {
+            "id": "p3-rest-006",
+            "title": "API versioning strategies"
+          },
+          {
+            "id": "p3-rest-008",
+            "title": "API documentation with Swagger / OpenAPI"
+          },
+          {
+            "id": "p3-rest-009",
+            "title": "File upload and download (MultipartFile)"
+          }
         ]
       },
       {
         "id": "p3-jpa",
         "title": "Spring Data JPA and Hibernate",
         "items": [
-          { "id": "p3-jpa-001", "title": "Entity mapping" },
+          {
+            "id": "p3-jpa-001",
+            "title": "Entity mapping"
+          },
           {
             "id": "p3-jpa-002",
             "title": "Relationships: One-to-One, One-to-Many, Many-to-Many"
           },
           {
+            "id": "p3-jpa-009",
+            "title": "Cascade types and fetch types"
+          },
+          {
             "id": "p3-jpa-003",
             "title": "Repository pattern: JpaRepository, CrudRepository"
           },
-          { "id": "p3-jpa-004", "title": "JPQL and native queries" },
+          {
+            "id": "p3-jpa-004",
+            "title": "Query derivation, JPQL and native queries"
+          },
           {
             "id": "p3-jpa-005",
             "title": "Lazy vs Eager loading (N+1 problem)"
           },
-          { "id": "p3-jpa-006", "title": "Transaction management" },
-          { "id": "p3-jpa-007", "title": "Second-level caching" },
+          {
+            "id": "p3-jpa-006",
+            "title": "Transaction management (@Transactional, propagation, isolation levels)"
+          },
           {
             "id": "p3-jpa-008",
-            "title": "Query optimization and entity graphs"
+            "title": "Entity graphs and query optimization"
           }
         ]
       },
       {
         "id": "p3-sec",
-        "title": "Spring Security (Advanced)",
+        "title": "Spring Security",
         "items": [
-          { "id": "p3-sec-001", "title": "Authentication vs Authorization" },
-          { "id": "p3-sec-002", "title": "Security filter chain internals" },
+          {
+            "id": "p3-sec-001",
+            "title": "Authentication vs Authorization"
+          },
+          {
+            "id": "p3-sec-002",
+            "title": "Security filter chain internals"
+          },
+          {
+            "id": "p3-sec-006",
+            "title": "UserDetailsService and password encoding (BCrypt)"
+          },
           {
             "id": "p3-sec-003",
-            "title": "JWT implementation (access + refresh tokens)"
+            "title": "JWT implementation from scratch (access + refresh tokens)"
           },
           {
             "id": "p3-sec-004",
-            "title": "Role-based and permission-based access control"
+            "title": "Role-based access control (method security with @PreAuthorize)"
           },
-          { "id": "p3-sec-005", "title": "OAuth2 and OpenID Connect" },
-          { "id": "p3-sec-006", "title": "Password encoding (BCrypt, Argon2)" },
-          { "id": "p3-sec-007", "title": "CORS and CSRF handling" },
+          {
+            "id": "p3-sec-005",
+            "title": "OAuth2 and OpenID Connect"
+          },
+          {
+            "id": "p3-sec-007",
+            "title": "CORS and CSRF handling"
+          },
           {
             "id": "p3-sec-008",
-            "title": "Custom authentication providers and filters"
-          },
-          { "id": "p3-sec-009", "title": "Keycloak basics" }
+            "title": "Custom authentication filters"
+          }
         ]
       },
       {
-        "id": "p3-reactive",
-        "title": "Reactive Programming (Spring WebFlux)",
+        "id": "p3-common",
+        "title": "Common Backend Features",
         "items": [
           {
-            "id": "p3-reactive-001",
-            "title": "Imperative vs reactive programming model"
+            "id": "p3-common-001",
+            "title": "Sending emails (JavaMailSender, SMTP, HTML mail)"
           },
           {
-            "id": "p3-reactive-002",
-            "title": "Mono, Flux and Reactive Streams spec"
+            "id": "p3-common-002",
+            "title": "Scheduling tasks (@Scheduled, cron expressions)"
           },
           {
-            "id": "p3-reactive-003",
-            "title": "WebClient for non-blocking HTTP calls"
+            "id": "p3-common-003",
+            "title": "Asynchronous execution (@Async)"
           },
           {
-            "id": "p3-reactive-004",
-            "title": "R2DBC for reactive database access"
+            "id": "p3-common-004",
+            "title": "WebSocket (STOMP, SockJS, real-time chat)"
           },
-          { "id": "p3-reactive-005", "title": "Backpressure handling" }
-        ]
-      },
-      {
-        "id": "p3-msg",
-        "title": "Messaging and Event-Driven Architecture",
-        "items": [
-          { "id": "p3-msg-001", "title": "Apache Kafka basics" },
-          { "id": "p3-msg-002", "title": "Spring Kafka integration" },
-          { "id": "p3-msg-003", "title": "RabbitMQ and Spring AMQP" },
           {
-            "id": "p3-msg-004",
-            "title": "Event-driven vs request-driven design"
-          },
-          { "id": "p3-msg-005", "title": "Idempotency and message ordering" }
-        ]
-      },
-      {
-        "id": "p3-batch",
-        "title": "Batch Processing",
-        "items": [
-          {
-            "id": "p3-batch-001",
-            "title": "Spring Batch: Jobs, Steps, ItemReader/Processor/Writer"
-          },
-          { "id": "p3-batch-002", "title": "Chunk-oriented processing" },
-          { "id": "p3-batch-003", "title": "Scheduling batch jobs" }
+            "id": "p3-common-005",
+            "title": "Handling configuration for different environments"
+          }
         ]
       },
       {
         "id": "p3-test",
         "title": "Testing",
         "items": [
-          { "id": "p3-test-001", "title": "Unit testing with JUnit 5" },
-          { "id": "p3-test-002", "title": "Mocking with Mockito" },
+          {
+            "id": "p3-test-001",
+            "title": "Unit testing with JUnit 5"
+          },
+          {
+            "id": "p3-test-002",
+            "title": "Mocking with Mockito"
+          },
           {
             "id": "p3-test-003",
             "title": "@WebMvcTest, @DataJpaTest, @SpringBootTest"
           },
           {
             "id": "p3-test-004",
-            "title": "Integration testing with TestContainers"
-          },
-          { "id": "p3-test-005", "title": "Contract testing basics" }
+            "title": "Integration testing with Testcontainers"
+          }
         ]
       }
     ]
   },
   {
     "id": "phase-4",
-    "title": "Databases (MongoDB + MySQL)",
+    "title": "Database",
     "sections": [
       {
-        "id": "p4-mongo",
-        "title": "MongoDB Basics",
+        "id": "p4-sqlfund",
+        "title": "Database Fundamentals",
         "items": [
           {
-            "id": "p4-mongo-001",
-            "title": "Document-oriented model: collections, documents, BSON"
+            "id": "p4-sqlfund-001",
+            "title": "What is a Database and DBMS"
           },
           {
-            "id": "p4-mongo-002",
-            "title": "CRUD operations and bulk variants"
+            "id": "p4-sqlfund-002",
+            "title": "RDBMS vs NoSQL (overview)"
           },
           {
-            "id": "p4-mongo-003",
-            "title": "Query operators: comparison, logical, element"
+            "id": "p4-sqlfund-004",
+            "title": "Tables, Rows, Columns"
           },
           {
-            "id": "p4-mongo-004",
-            "title": "Schema design: embedding vs referencing"
+            "id": "p4-sqlfund-012",
+            "title": "MySQL Installation and Workbench"
           },
-          { "id": "p4-mongo-005", "title": "Indexes: single-field, compound" },
-          { "id": "p4-mongo-006", "title": "Aggregation pipeline basics" },
-          { "id": "p4-mongo-007", "title": "Spring Data MongoDB" },
-          { "id": "p4-mongo-008", "title": "MongoTemplate vs MongoRepository" }
+          {
+            "id": "p4-sqlfund-013",
+            "title": "SQL Categories (DDL, DML, DQL, DCL, TCL)"
+          },
+          {
+            "id": "p4-sqlfund-005",
+            "title": "Creating Database and Tables"
+          },
+          {
+            "id": "p4-sqlfund-006",
+            "title": "SQL Data Types (numeric, string, date/time, boolean)"
+          },
+          {
+            "id": "p4-sqlfund-014",
+            "title": "NULL and Its Behavior"
+          }
         ]
       },
       {
-        "id": "p4-sqlfund",
-        "title": "MySQL: Database Fundamentals",
+        "id": "p4-keys",
+        "title": "Keys, Constraints and Relationships",
         "items": [
-          { "id": "p4-sqlfund-001", "title": "Database and DBMS" },
-          {
-            "id": "p4-sqlfund-002",
-            "title": "Types of databases: Relational vs Non-Relational with examples"
-          },
-          { "id": "p4-sqlfund-003", "title": "SQL and MySQL" },
-          { "id": "p4-sqlfund-004", "title": "Table, Column, Row" },
-          {
-            "id": "p4-sqlfund-005",
-            "title": "Creating first database and first table"
-          },
-          { "id": "p4-sqlfund-006", "title": "SQL datatypes" },
-          {
-            "id": "p4-sqlfund-007",
-            "title": "Database and table related queries"
-          },
           {
             "id": "p4-sqlfund-008",
-            "title": "Keys: Primary Key and Foreign Key"
+            "title": "Primary Key and Composite Key"
           },
-          { "id": "p4-sqlfund-009", "title": "Constraints" },
+          {
+            "id": "p4-keys-001",
+            "title": "Foreign Key"
+          },
+          {
+            "id": "p4-keys-002",
+            "title": "Candidate, Alternate and Surrogate Keys"
+          },
+          {
+            "id": "p4-sqlfund-009",
+            "title": "Constraints (NOT NULL, UNIQUE, DEFAULT, CHECK, AUTO_INCREMENT)"
+          },
           {
             "id": "p4-sqlfund-010",
-            "title": "Foreign keys revisited and cascading"
+            "title": "Cascading Rules (ON DELETE, ON UPDATE)"
           },
-          { "id": "p4-sqlfund-011", "title": "Normalization: 1NF, 2NF, 3NF" }
+          {
+            "id": "p4-keys-003",
+            "title": "One-to-One, One-to-Many, Many-to-Many (join table)"
+          }
         ]
       },
       {
         "id": "p4-sqlcrud",
-        "title": "MySQL: SQL Basics and CRUD",
+        "title": "SQL Basics and CRUD",
         "items": [
-          { "id": "p4-sqlcrud-001", "title": "SELECT and INSERT commands" },
-          { "id": "p4-sqlcrud-002", "title": "SELECT in detail" },
-          { "id": "p4-sqlcrud-003", "title": "WHERE clause and operators" },
-          { "id": "p4-sqlcrud-004", "title": "LIMIT and ORDER BY" },
-          { "id": "p4-sqlcrud-005", "title": "Aggregate functions" },
-          { "id": "p4-sqlcrud-006", "title": "GROUP BY and HAVING" },
-          { "id": "p4-sqlcrud-007", "title": "General order of SQL commands" },
-          { "id": "p4-sqlcrud-008", "title": "UPDATE and DELETE" },
-          { "id": "p4-sqlcrud-009", "title": "Practice questions" }
+          {
+            "id": "p4-sqlcrud-001",
+            "title": "INSERT, UPDATE, DELETE"
+          },
+          {
+            "id": "p4-sqlcrud-003",
+            "title": "SELECT, WHERE and Operators (AND, OR, IN, BETWEEN, LIKE, IS NULL)"
+          },
+          {
+            "id": "p4-sqlcrud-004",
+            "title": "ORDER BY, LIMIT, OFFSET"
+          },
+          {
+            "id": "p4-sqlcrud-010",
+            "title": "DISTINCT"
+          },
+          {
+            "id": "p4-sqlcrud-005",
+            "title": "Aggregate Functions (COUNT, SUM, AVG, MIN, MAX)"
+          },
+          {
+            "id": "p4-sqlcrud-006",
+            "title": "GROUP BY and HAVING"
+          },
+          {
+            "id": "p4-sqlcrud-011",
+            "title": "WHERE vs HAVING"
+          },
+          {
+            "id": "p4-sqlcrud-007",
+            "title": "Logical Order of SQL Execution"
+          },
+          {
+            "id": "p4-sqlcrud-012",
+            "title": "Common Functions (string, date, numeric, CASE, COALESCE, IFNULL)"
+          }
+        ]
+      },
+      {
+        "id": "p4-joins",
+        "title": "Joins and Combining Data",
+        "items": [
+          {
+            "id": "p4-sqladv-003",
+            "title": "INNER JOIN"
+          },
+          {
+            "id": "p4-joins-001",
+            "title": "LEFT JOIN and RIGHT JOIN"
+          },
+          {
+            "id": "p4-joins-002",
+            "title": "FULL OUTER JOIN (workaround in MySQL)"
+          },
+          {
+            "id": "p4-joins-003",
+            "title": "CROSS JOIN"
+          },
+          {
+            "id": "p4-joins-004",
+            "title": "SELF JOIN"
+          },
+          {
+            "id": "p4-joins-005",
+            "title": "Joining Multiple Tables"
+          },
+          {
+            "id": "p4-sqladv-004",
+            "title": "UNION and UNION ALL"
+          },
+          {
+            "id": "p4-joins-006",
+            "title": "INTERSECT and EXCEPT (idea)"
+          }
         ]
       },
       {
         "id": "p4-sqladv",
-        "title": "MySQL: SQL Advanced Querying",
+        "title": "Advanced Querying",
         "items": [
           {
-            "id": "p4-sqladv-001",
-            "title": "ALTER, CHANGE and MODIFY commands"
+            "id": "p4-sqladv-005",
+            "title": "Subqueries (scalar, row, table, correlated)"
           },
-          { "id": "p4-sqladv-002", "title": "TRUNCATE command" },
-          { "id": "p4-sqladv-003", "title": "JOINS in SQL" },
-          { "id": "p4-sqladv-004", "title": "UNION in SQL" },
-          { "id": "p4-sqladv-005", "title": "SQL Subqueries" },
-          { "id": "p4-sqladv-006", "title": "MySQL Views" },
-          { "id": "p4-sqladv-007", "title": "Practice questions" },
           {
-            "id": "p4-sqladv-008",
-            "title": "Composite queries: combining multiple SQL concepts"
+            "id": "p4-sqladv-009",
+            "title": "IN vs EXISTS"
+          },
+          {
+            "id": "p4-sqladv-006",
+            "title": "Views"
+          },
+          {
+            "id": "p4-sqladv-010",
+            "title": "CTE (WITH clause), Recursive CTE (basic idea)"
+          },
+          {
+            "id": "p4-sqladv-011",
+            "title": "Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD)"
+          },
+          {
+            "id": "p4-sqladv-012",
+            "title": "PARTITION BY and Running Totals"
+          },
+          {
+            "id": "p4-sqladv-013",
+            "title": "Pagination Queries"
+          }
+        ]
+      },
+      {
+        "id": "p4-design",
+        "title": "Database Design",
+        "items": [
+          {
+            "id": "p4-design-001",
+            "title": "ER Diagram (entities, attributes, relationships)"
+          },
+          {
+            "id": "p4-sqlfund-011",
+            "title": "Normalization (1NF, 2NF, 3NF, BCNF)"
+          },
+          {
+            "id": "p4-design-002",
+            "title": "Denormalization and When to Use It"
+          },
+          {
+            "id": "p4-design-003",
+            "title": "Designing a Real Schema (e-commerce, chat app, library)"
+          },
+          {
+            "id": "p4-design-004",
+            "title": "Naming Conventions and Best Practices"
+          },
+          {
+            "id": "p4-design-005",
+            "title": "Soft Delete vs Hard Delete"
+          },
+          {
+            "id": "p4-design-006",
+            "title": "Auditing Columns (created_at, updated_at)"
           }
         ]
       },
       {
         "id": "p4-sqlperf",
-        "title": "MySQL: Performance and Important Concepts",
+        "title": "Indexes and Query Performance",
         "items": [
           {
             "id": "p4-sqlperf-001",
-            "title": "Indexes: basic concept and composite indexes"
+            "title": "What is an Index and How a B+ Tree Index Works"
           },
-          { "id": "p4-sqlperf-002", "title": "EXPLAIN: query execution plan" },
           {
-            "id": "p4-sqlperf-003",
-            "title": "Transactions and ACID properties"
+            "id": "p4-sqlperf-008",
+            "title": "Clustered vs Non-Clustered Index"
           },
-          { "id": "p4-sqlperf-004", "title": "COMMIT, ROLLBACK, SAVEPOINT" },
-          { "id": "p4-sqlperf-005", "title": "Isolation levels" },
           {
-            "id": "p4-sqlperf-006",
-            "title": "Row-level vs Table-level locking"
+            "id": "p4-sqlperf-009",
+            "title": "Single-Column, Composite and Unique Indexes"
           },
-          { "id": "p4-sqlperf-007", "title": "Deadlocks" }
+          {
+            "id": "p4-sqlperf-010",
+            "title": "Leftmost Prefix Rule"
+          },
+          {
+            "id": "p4-sqlperf-011",
+            "title": "Covering Index"
+          },
+          {
+            "id": "p4-sqlperf-012",
+            "title": "When Indexes Help and When They Hurt"
+          },
+          {
+            "id": "p4-sqlperf-002",
+            "title": "EXPLAIN and Query Execution Plan"
+          },
+          {
+            "id": "p4-sqlperf-013",
+            "title": "Common Slow Query Causes (SELECT *, functions on indexed column, missing index)"
+          },
+          {
+            "id": "p4-sqlperf-014",
+            "title": "N+1 Query Problem"
+          }
         ]
       },
       {
-        "id": "p4-cmp",
-        "title": "SQL vs NoSQL",
+        "id": "p4-tx",
+        "title": "Transactions and Concurrency",
         "items": [
           {
-            "id": "p4-cmp-001",
-            "title": "When to choose relational vs document-based storage"
+            "id": "p4-sqlperf-003",
+            "title": "Transactions and ACID"
           },
           {
-            "id": "p4-cmp-002",
-            "title": "Trade-offs: consistency vs flexibility vs scalability"
+            "id": "p4-sqlperf-004",
+            "title": "COMMIT, ROLLBACK, SAVEPOINT"
           },
-          { "id": "p4-cmp-003", "title": "Polyglot persistence" }
+          {
+            "id": "p4-tx-001",
+            "title": "Concurrency Problems (dirty read, non-repeatable read, phantom read)"
+          },
+          {
+            "id": "p4-sqlperf-005",
+            "title": "Isolation Levels"
+          },
+          {
+            "id": "p4-sqlperf-006",
+            "title": "Locking (row-level, table-level, shared and exclusive)"
+          },
+          {
+            "id": "p4-sqlperf-007",
+            "title": "Deadlocks"
+          },
+          {
+            "id": "p4-tx-002",
+            "title": "Optimistic vs Pessimistic Locking"
+          },
+          {
+            "id": "p4-tx-003",
+            "title": "MVCC (basic idea)"
+          }
+        ]
+      },
+      {
+        "id": "p4-stored",
+        "title": "Stored Logic and Database Objects",
+        "items": [
+          {
+            "id": "p4-stored-001",
+            "title": "Stored Procedures"
+          },
+          {
+            "id": "p4-stored-002",
+            "title": "Functions"
+          },
+          {
+            "id": "p4-stored-003",
+            "title": "Triggers"
+          },
+          {
+            "id": "p4-stored-004",
+            "title": "Views vs Materialized Views (idea)"
+          },
+          {
+            "id": "p4-stored-005",
+            "title": "Sequences and Auto-increment Strategies"
+          }
+        ]
+      },
+      {
+        "id": "p4-internals",
+        "title": "MySQL Internals (Essentials)",
+        "items": [
+          {
+            "id": "p4-internals-001",
+            "title": "Storage Engines (InnoDB vs MyISAM)"
+          },
+          {
+            "id": "p4-internals-002",
+            "title": "Character Sets and Collation"
+          },
+          {
+            "id": "p4-internals-003",
+            "title": "Users, Roles and Privileges"
+          },
+          {
+            "id": "p4-internals-004",
+            "title": "Backup and Restore (mysqldump)"
+          },
+          {
+            "id": "p4-internals-005",
+            "title": "Slow Query Log"
+          },
+          {
+            "id": "p4-internals-006",
+            "title": "SQL Injection and PreparedStatement"
+          }
         ]
       }
     ]
@@ -825,45 +1247,87 @@
     "sections": [
       {
         "id": "p5-found",
-        "title": "Foundations",
+        "title": "Fundamentals & Architecture",
         "items": [
-          { "id": "p5-found-001", "title": "Monolith vs Microservices" },
           {
-            "id": "p5-found-002",
-            "title": "Service decomposition: DDD and bounded context"
+            "id": "p5-found-001",
+            "title": "Monolith"
           },
-          { "id": "p5-found-003", "title": "Database per service pattern" },
           {
-            "id": "p5-found-004",
-            "title": "Synchronous vs asynchronous communication"
+            "id": "p5-found-005",
+            "title": "Why Monolith Fails"
+          },
+          {
+            "id": "p5-found-006",
+            "title": "Microservices"
+          },
+          {
+            "id": "p5-found-007",
+            "title": "When to use Microservices and When To Avoid"
+          },
+          {
+            "id": "p5-found-008",
+            "title": "Microservices Architecture"
           }
         ]
       },
       {
         "id": "p5-comm",
-        "title": "Inter-Service Communication",
+        "title": "Synchronous Communication",
         "items": [
           {
             "id": "p5-comm-001",
-            "title": "REST-based communication between services"
+            "title": "Inter-service Communication"
           },
-          { "id": "p5-comm-002", "title": "Feign Client" },
           {
-            "id": "p5-comm-003",
-            "title": "WebClient for service-to-service calls"
+            "id": "p5-comm-005",
+            "title": "Synchronous Communication & Characteristics"
           },
-          { "id": "p5-comm-004", "title": "gRPC basics" }
+          {
+            "id": "p5-comm-006",
+            "title": "Communication Using RestTemplate"
+          },
+          {
+            "id": "p5-comm-007",
+            "title": "Communication Using RestClient"
+          },
+          {
+            "id": "p5-comm-002",
+            "title": "Declarative Communication Using FeignClient"
+          },
+          {
+            "id": "p5-comm-008",
+            "title": "Feign Client Advanced Features"
+          },
+          {
+            "id": "p5-comm-009",
+            "title": "RestTemplate vs RestClient vs FeignClient"
+          }
         ]
       },
       {
         "id": "p5-disc",
-        "title": "Service Discovery and Load Balancing",
+        "title": "Service Discovery",
         "items": [
-          { "id": "p5-disc-001", "title": "Netflix Eureka" },
-          { "id": "p5-disc-002", "title": "Spring Cloud LoadBalancer" },
+          {
+            "id": "p5-disc-004",
+            "title": "The Problem With Microservice Communication"
+          },
+          {
+            "id": "p5-disc-005",
+            "title": "What Is Service Discovery?"
+          },
+          {
+            "id": "p5-disc-001",
+            "title": "Setup Eureka Server"
+          },
           {
             "id": "p5-disc-003",
-            "title": "Service registration and health checks"
+            "title": "Register & Discover Microservices On Eureka"
+          },
+          {
+            "id": "p5-disc-006",
+            "title": "Service Discovery Internals"
           }
         ]
       },
@@ -872,14 +1336,20 @@
         "title": "API Gateway",
         "items": [
           {
-            "id": "p5-gw-001",
-            "title": "Spring Cloud Gateway: routing and predicates"
+            "id": "p5-gw-005",
+            "title": "Problem Without API Gateway"
           },
-          { "id": "p5-gw-002", "title": "Gateway filters (pre/post)" },
-          { "id": "p5-gw-003", "title": "Rate limiting at the gateway" },
           {
-            "id": "p5-gw-004",
-            "title": "Centralized cross-cutting concerns (auth, logging)"
+            "id": "p5-gw-006",
+            "title": "API Gateway Architecture"
+          },
+          {
+            "id": "p5-gw-001",
+            "title": "API Gateway Implementation"
+          },
+          {
+            "id": "p5-gw-002",
+            "title": "Gateway Filters (global, custom, auth, rate limiting)"
           }
         ]
       },
@@ -887,34 +1357,116 @@
         "id": "p5-config",
         "title": "Centralized Configuration",
         "items": [
-          { "id": "p5-config-001", "title": "Spring Cloud Config Server" },
           {
-            "id": "p5-config-002",
-            "title": "Externalizing configuration across services"
+            "id": "p5-config-004",
+            "title": "Why Centralized Config?"
+          },
+          {
+            "id": "p5-config-001",
+            "title": "Spring Cloud Config Server"
+          },
+          {
+            "id": "p5-config-005",
+            "title": "Config from Git"
           },
           {
             "id": "p5-config-003",
-            "title": "Dynamic refresh with @RefreshScope"
+            "title": "Refreshing Config Without Restart"
           }
         ]
       },
       {
         "id": "p5-resil",
-        "title": "Resilience and Fault Tolerance",
+        "title": "Resilience & Fault Tolerance",
         "items": [
           {
-            "id": "p5-resil-001",
-            "title": "Circuit Breaker with Resilience4j"
+            "id": "p5-resil-005",
+            "title": "Resilience & Fault Tolerance Overview"
+          },
+          {
+            "id": "p5-resil-004",
+            "title": "Timeout / TimeLimiter"
           },
           {
             "id": "p5-resil-002",
-            "title": "Retry, Rate Limiter, Bulkhead, Time Limiter"
+            "title": "Retry"
+          },
+          {
+            "id": "p5-resil-001",
+            "title": "Circuit Breaker"
           },
           {
             "id": "p5-resil-003",
-            "title": "Fallback methods and graceful degradation"
+            "title": "Fallback"
           },
-          { "id": "p5-resil-004", "title": "Timeout handling between services" }
+          {
+            "id": "p5-resil-006",
+            "title": "Bulkhead"
+          },
+          {
+            "id": "p5-resil-007",
+            "title": "Rate Limiter"
+          },
+          {
+            "id": "p5-resil-008",
+            "title": "Combining Resilience Patterns (Resilience4j)"
+          }
+        ]
+      },
+      {
+        "id": "p5-msg",
+        "title": "Asynchronous Communication & Messaging",
+        "items": [
+          {
+            "id": "p5-found-004",
+            "title": "Asynchronous Communication"
+          },
+          {
+            "id": "p5-msg-001",
+            "title": "Event-Driven Architecture"
+          },
+          {
+            "id": "p5-msg-002",
+            "title": "Message Broker Concepts (queue, topic, producer, consumer)"
+          },
+          {
+            "id": "p5-msg-003",
+            "title": "RabbitMQ (exchanges, queues, routing, acknowledgements)"
+          },
+          {
+            "id": "p5-msg-004",
+            "title": "Apache Kafka (topics, partitions, consumer groups, offsets)"
+          },
+          {
+            "id": "p5-msg-005",
+            "title": "RabbitMQ vs Kafka"
+          },
+          {
+            "id": "p5-msg-006",
+            "title": "Handling Failures (retry, dead letter queue, idempotent consumers)"
+          }
+        ]
+      },
+      {
+        "id": "p5-data",
+        "title": "Data Management",
+        "items": [
+          {
+            "id": "p5-found-003",
+            "title": "Database per Service"
+          },
+          {
+            "id": "p5-data-001",
+            "title": "Why Distributed Transactions Are Hard"
+          },
+          {
+            "id": "p5-data-003",
+            "title": "Eventual Consistency"
+          },
+          {
+            "id": "p5-data-002",
+            "title": "Saga Pattern (choreography vs orchestration)"
+          }
         ]
       },
       {
@@ -922,33 +1474,25 @@
         "title": "Observability",
         "items": [
           {
+            "id": "p5-obs-004",
+            "title": "Logs, Metrics & Traces"
+          },
+          {
             "id": "p5-obs-001",
-            "title": "Centralized logging and correlation IDs"
+            "title": "Centralized Logging"
+          },
+          {
+            "id": "p5-obs-005",
+            "title": "Metrics and Monitoring (Actuator, Prometheus, Grafana)"
           },
           {
             "id": "p5-obs-002",
-            "title": "Distributed tracing: Micrometer Tracing with Zipkin"
+            "title": "Distributed Tracing (Micrometer / OpenTelemetry, Zipkin / Jaeger)"
           },
           {
             "id": "p5-obs-003",
-            "title": "Health monitoring with Actuator across services"
+            "title": "Health Checks"
           }
-        ]
-      },
-      {
-        "id": "p5-data",
-        "title": "Data Consistency Across Services",
-        "items": [
-          {
-            "id": "p5-data-001",
-            "title": "Distributed transactions problem (why 2PC does not scale)"
-          },
-          {
-            "id": "p5-data-002",
-            "title": "Saga pattern: choreography vs orchestration"
-          },
-          { "id": "p5-data-003", "title": "Eventual consistency" },
-          { "id": "p5-data-004", "title": "Outbox pattern" }
         ]
       },
       {
@@ -956,33 +1500,72 @@
         "title": "Security in Microservices",
         "items": [
           {
-            "id": "p5-sec-001",
-            "title": "Centralized authentication with OAuth2/JWT at the gateway"
+            "id": "p5-sec-004",
+            "title": "Security Challenges in Microservices"
           },
-          { "id": "p5-sec-002", "title": "Token propagation between services" },
-          { "id": "p5-sec-003", "title": "Keycloak as an identity provider" }
-        ]
-      },
-      {
-        "id": "p5-arch",
-        "title": "Architectural Patterns",
-        "items": [
-          { "id": "p5-arch-001", "title": "API composition pattern" },
-          { "id": "p5-arch-002", "title": "Backend for Frontend (BFF)" },
-          { "id": "p5-arch-003", "title": "Strangler Fig pattern" }
+          {
+            "id": "p5-sec-001",
+            "title": "JWT Verification at API Gateway"
+          },
+          {
+            "id": "p5-sec-002",
+            "title": "Token Propagation Between Services"
+          },
+          {
+            "id": "p5-sec-005",
+            "title": "Service-to-Service Security"
+          }
         ]
       },
       {
         "id": "p5-test",
-        "title": "Testing Microservices",
+        "title": "Testing & Best Practices",
         "items": [
           {
-            "id": "p5-test-001",
-            "title": "Contract testing with Spring Cloud Contract"
+            "id": "p5-test-002",
+            "title": "Testing Microservices (unit, integration)"
           },
           {
-            "id": "p5-test-002",
-            "title": "Integration testing across services with TestContainers"
+            "id": "p5-test-003",
+            "title": "Common Microservices Anti-patterns"
+          }
+        ]
+      },
+      {
+        "id": "p5-deploy",
+        "title": "Deploying Microservices",
+        "items": [
+          {
+            "id": "p5-deploy-001",
+            "title": "Dockerizing Each Microservice (Dockerfile per service)"
+          },
+          {
+            "id": "p5-deploy-002",
+            "title": "Running All Services Together with Docker Compose"
+          },
+          {
+            "id": "p5-deploy-003",
+            "title": "Service Name vs localhost Inside Containers"
+          },
+          {
+            "id": "p5-deploy-004",
+            "title": "Making Eureka, Config Server and API Gateway Work in Docker"
+          },
+          {
+            "id": "p5-deploy-005",
+            "title": "Configuration Using Environment Variables and Profiles"
+          },
+          {
+            "id": "p5-deploy-006",
+            "title": "Startup Order and Health Checks"
+          },
+          {
+            "id": "p5-deploy-007",
+            "title": "Running RabbitMQ / Kafka / Zipkin in Containers"
+          },
+          {
+            "id": "p5-deploy-008",
+            "title": "Exposing Only the API Gateway"
           }
         ]
       }
@@ -1000,43 +1583,92 @@
             "id": "p6-html-001",
             "title": "Document structure: DOCTYPE, html, head, body"
           },
-          { "id": "p6-html-002", "title": "Semantic elements" },
-          { "id": "p6-html-003", "title": "Text elements, lists, tables" },
+          {
+            "id": "p6-html-002",
+            "title": "Semantic elements"
+          },
+          {
+            "id": "p6-html-003",
+            "title": "Text elements, lists, tables"
+          },
           {
             "id": "p6-html-004",
-            "title": "Forms: input types, labels, fieldsets, validation attributes"
+            "title": "Forms: input types, labels, validation attributes"
           },
           {
             "id": "p6-html-005",
             "title": "Links, images, and media embedding"
           },
-          { "id": "p6-html-006", "title": "Attributes: id, class, data-*" },
-          { "id": "p6-html-007", "title": "Accessibility basics" },
-          { "id": "p6-html-008", "title": "Meta tags: viewport, charset, SEO" }
+          {
+            "id": "p6-html-006",
+            "title": "Attributes: id, class, data-*"
+          },
+          {
+            "id": "p6-html-007",
+            "title": "Accessibility basics"
+          },
+          {
+            "id": "p6-html-008",
+            "title": "Meta tags: viewport, charset"
+          }
         ]
       },
       {
         "id": "p6-css",
         "title": "CSS Fundamentals",
         "items": [
-          { "id": "p6-css-001", "title": "Selectors" },
-          { "id": "p6-css-002", "title": "Specificity and the cascade" },
-          { "id": "p6-css-003", "title": "Box model" },
-          { "id": "p6-css-004", "title": "Display types" },
-          { "id": "p6-css-005", "title": "Positioning" },
-          { "id": "p6-css-006", "title": "Flexbox" },
-          { "id": "p6-css-007", "title": "CSS Grid" },
+          {
+            "id": "p6-css-001",
+            "title": "Selectors"
+          },
+          {
+            "id": "p6-css-002",
+            "title": "Specificity and the cascade"
+          },
+          {
+            "id": "p6-css-003",
+            "title": "Box model"
+          },
+          {
+            "id": "p6-css-004",
+            "title": "Display types"
+          },
+          {
+            "id": "p6-css-005",
+            "title": "Positioning"
+          },
+          {
+            "id": "p6-css-006",
+            "title": "Flexbox"
+          },
+          {
+            "id": "p6-css-007",
+            "title": "CSS Grid"
+          },
           {
             "id": "p6-css-008",
             "title": "Responsive design: media queries, mobile-first"
           },
-          { "id": "p6-css-009", "title": "Units: px, %, em, rem, vw, vh" },
-          { "id": "p6-css-010", "title": "CSS variables" },
-          { "id": "p6-css-011", "title": "Transitions and animations" },
-          { "id": "p6-css-012", "title": "Typography and web fonts" },
-          { "id": "p6-css-013", "title": "CSS methodologies: BEM" },
-          { "id": "p6-css-014", "title": "SCSS/SASS basics" },
-          { "id": "p6-css-015", "title": "Tailwind CSS fundamentals" }
+          {
+            "id": "p6-css-009",
+            "title": "Units: px, %, em, rem, vw, vh"
+          },
+          {
+            "id": "p6-css-010",
+            "title": "CSS variables"
+          },
+          {
+            "id": "p6-css-011",
+            "title": "Transitions and animations"
+          },
+          {
+            "id": "p6-css-012",
+            "title": "Typography and web fonts"
+          },
+          {
+            "id": "p6-css-015",
+            "title": "Utility-first CSS: Tailwind CSS fundamentals"
+          }
         ]
       }
     ]
@@ -1057,8 +1689,18 @@
             "id": "p7-core-002",
             "title": "Data types: primitives vs reference types"
           },
-          { "id": "p7-core-003", "title": "Operators and type coercion" },
-          { "id": "p7-core-004", "title": "Control flow and loops" },
+          {
+            "id": "p7-core-003",
+            "title": "Operators and type coercion"
+          },
+          {
+            "id": "p7-core-004",
+            "title": "Control flow: if-else, switch, ternary"
+          },
+          {
+            "id": "p7-core-009",
+            "title": "Loops: for, while, do-while, for-in, for-of"
+          },
           {
             "id": "p7-core-005",
             "title": "Functions: declarations, expressions, arrow, default and rest parameters"
@@ -1067,8 +1709,14 @@
             "id": "p7-core-006",
             "title": "Hoisting and the temporal dead zone"
           },
-          { "id": "p7-core-007", "title": "Closures and lexical scope" },
-          { "id": "p7-core-008", "title": "The this keyword" }
+          {
+            "id": "p7-core-007",
+            "title": "Closures and lexical scope"
+          },
+          {
+            "id": "p7-core-008",
+            "title": "The this keyword"
+          }
         ]
       },
       {
@@ -1083,9 +1731,18 @@
             "id": "p7-obj-002",
             "title": "Array methods: map, filter, reduce, forEach, find, some, every"
           },
-          { "id": "p7-obj-003", "title": "Destructuring" },
-          { "id": "p7-obj-004", "title": "Spread and rest operators" },
-          { "id": "p7-obj-005", "title": "Immutability patterns" }
+          {
+            "id": "p7-obj-003",
+            "title": "Destructuring"
+          },
+          {
+            "id": "p7-obj-004",
+            "title": "Spread and rest operators"
+          },
+          {
+            "id": "p7-obj-005",
+            "title": "Immutability patterns"
+          }
         ]
       },
       {
@@ -1096,19 +1753,28 @@
             "id": "p7-async-001",
             "title": "Call stack, event loop, task queue"
           },
-          { "id": "p7-async-002", "title": "Callbacks and callback hell" },
+          {
+            "id": "p7-async-002",
+            "title": "Callbacks and callback hell"
+          },
           {
             "id": "p7-async-003",
             "title": "Promises: chaining, all, race, allSettled"
           },
-          { "id": "p7-async-004", "title": "async/await and error handling" }
+          {
+            "id": "p7-async-004",
+            "title": "async/await and error handling"
+          }
         ]
       },
       {
         "id": "p7-dom",
         "title": "DOM Manipulation",
         "items": [
-          { "id": "p7-dom-001", "title": "Selecting elements" },
+          {
+            "id": "p7-dom-001",
+            "title": "Selecting elements"
+          },
           {
             "id": "p7-dom-002",
             "title": "Creating, modifying, removing DOM elements"
@@ -1127,22 +1793,36 @@
         "id": "p7-browser",
         "title": "Browser APIs",
         "items": [
-          { "id": "p7-browser-001", "title": "Fetch API" },
+          {
+            "id": "p7-browser-001",
+            "title": "Fetch API"
+          },
           {
             "id": "p7-browser-002",
             "title": "LocalStorage vs SessionStorage vs Cookies"
           },
-          { "id": "p7-browser-003", "title": "JSON parsing and stringifying" }
+          {
+            "id": "p7-browser-003",
+            "title": "JSON parsing and stringifying"
+          }
         ]
       },
       {
         "id": "p7-es6",
         "title": "ES6+ Features",
         "items": [
-          { "id": "p7-es6-001", "title": "Template literals" },
-          { "id": "p7-es6-002", "title": "Modules: import/export" },
-          { "id": "p7-es6-003", "title": "Classes and inheritance" },
-          { "id": "p7-es6-004", "title": "Generators and iterators" },
+          {
+            "id": "p7-es6-001",
+            "title": "Template literals"
+          },
+          {
+            "id": "p7-es6-002",
+            "title": "Modules: import/export"
+          },
+          {
+            "id": "p7-es6-003",
+            "title": "Classes and inheritance"
+          },
           {
             "id": "p7-es6-005",
             "title": "Optional chaining and nullish coalescing"
@@ -1153,11 +1833,13 @@
         "id": "p7-tool",
         "title": "Tooling Basics",
         "items": [
-          { "id": "p7-tool-001", "title": "npm/yarn package management" },
-          { "id": "p7-tool-002", "title": "Understanding package.json" },
           {
-            "id": "p7-tool-003",
-            "title": "Basic bundler concepts (Vite/Webpack)"
+            "id": "p7-tool-001",
+            "title": "npm package management"
+          },
+          {
+            "id": "p7-tool-002",
+            "title": "Understanding package.json"
           }
         ]
       }
@@ -1171,46 +1853,81 @@
         "id": "p8-fund",
         "title": "React Fundamentals",
         "items": [
-          { "id": "p8-fund-001", "title": "JSX syntax and how it compiles" },
-          { "id": "p8-fund-002", "title": "Functional vs class components" },
+          {
+            "id": "p8-fund-001",
+            "title": "JSX syntax and how it compiles"
+          },
+          {
+            "id": "p8-fund-002",
+            "title": "Functional components"
+          },
           {
             "id": "p8-fund-003",
-            "title": "Props: passing data, prop types, default props"
+            "title": "Props: passing data, default props"
           },
-          { "id": "p8-fund-004", "title": "Rendering lists with keys" },
-          { "id": "p8-fund-005", "title": "Conditional rendering patterns" }
+          {
+            "id": "p8-fund-004",
+            "title": "Rendering lists with keys"
+          },
+          {
+            "id": "p8-fund-005",
+            "title": "Conditional rendering patterns"
+          }
         ]
       },
       {
         "id": "p8-hooks",
         "title": "Hooks",
         "items": [
-          { "id": "p8-hooks-001", "title": "useState" },
-          { "id": "p8-hooks-002", "title": "useEffect" },
-          { "id": "p8-hooks-003", "title": "useContext" },
-          { "id": "p8-hooks-004", "title": "useRef" },
-          { "id": "p8-hooks-005", "title": "useMemo and useCallback" },
-          { "id": "p8-hooks-006", "title": "useReducer" },
-          { "id": "p8-hooks-007", "title": "Custom hooks" }
+          {
+            "id": "p8-hooks-001",
+            "title": "useState"
+          },
+          {
+            "id": "p8-hooks-002",
+            "title": "useEffect"
+          },
+          {
+            "id": "p8-hooks-003",
+            "title": "useContext"
+          },
+          {
+            "id": "p8-hooks-004",
+            "title": "useRef"
+          },
+          {
+            "id": "p8-hooks-005",
+            "title": "useMemo and useCallback"
+          },
+          {
+            "id": "p8-hooks-006",
+            "title": "useReducer"
+          },
+          {
+            "id": "p8-hooks-007",
+            "title": "Custom hooks"
+          }
         ]
       },
       {
         "id": "p8-design",
         "title": "Component Design",
         "items": [
-          { "id": "p8-design-001", "title": "Composition vs inheritance" },
+          {
+            "id": "p8-design-001",
+            "title": "Component composition"
+          },
           {
             "id": "p8-design-002",
             "title": "Controlled vs uncontrolled components"
           },
-          { "id": "p8-design-003", "title": "Lifting state up" },
           {
-            "id": "p8-design-004",
-            "title": "Container/Presentational pattern"
+            "id": "p8-design-003",
+            "title": "Lifting state up"
           },
           {
             "id": "p8-design-005",
-            "title": "Folder structure and project architecture"
+            "title": "Folder structure: feature-based vs type-based"
           }
         ]
       },
@@ -1222,17 +1939,28 @@
             "id": "p8-route-001",
             "title": "React Router: Routes, Route, Link, useNavigate, useParams"
           },
-          { "id": "p8-route-002", "title": "Nested routes and layouts" },
-          { "id": "p8-route-003", "title": "Protected/private routes" }
+          {
+            "id": "p8-route-002",
+            "title": "Nested routes and layouts"
+          },
+          {
+            "id": "p8-route-003",
+            "title": "Protected/private routes"
+          }
         ]
       },
       {
         "id": "p8-state",
         "title": "State Management",
         "items": [
-          { "id": "p8-state-001", "title": "Context API for global state" },
-          { "id": "p8-state-002", "title": "Redux Toolkit" },
-          { "id": "p8-state-003", "title": "Zustand" },
+          {
+            "id": "p8-state-001",
+            "title": "Context API for global state"
+          },
+          {
+            "id": "p8-state-002",
+            "title": "Introduction to Redux Toolkit"
+          },
           {
             "id": "p8-state-004",
             "title": "When to use a state library vs local state"
@@ -1243,9 +1971,18 @@
         "id": "p8-forms",
         "title": "Forms in React",
         "items": [
-          { "id": "p8-forms-001", "title": "Controlled form inputs" },
-          { "id": "p8-forms-002", "title": "React Hook Form basics" },
-          { "id": "p8-forms-003", "title": "Validation with Zod or Yup" }
+          {
+            "id": "p8-forms-001",
+            "title": "Controlled form inputs"
+          },
+          {
+            "id": "p8-forms-002",
+            "title": "React Hook Form basics"
+          },
+          {
+            "id": "p8-forms-003",
+            "title": "Validation with Zod or Yup"
+          }
         ]
       },
       {
@@ -1260,16 +1997,28 @@
             "id": "p8-api-002",
             "title": "Axios interceptors: JWT, refresh-token flow, error handling"
           },
-          { "id": "p8-api-003", "title": "React Query (TanStack Query)" },
-          { "id": "p8-api-004", "title": "Handling loading and error states" },
-          { "id": "p8-api-005", "title": "API service layer" }
+          {
+            "id": "p8-api-003",
+            "title": "Introduction to React Query (TanStack Query)"
+          },
+          {
+            "id": "p8-api-004",
+            "title": "Handling loading and error states"
+          },
+          {
+            "id": "p8-api-005",
+            "title": "API service layer"
+          }
         ]
       },
       {
         "id": "p8-err",
         "title": "Error Handling",
         "items": [
-          { "id": "p8-err-001", "title": "Error Boundaries and fallback UI" },
+          {
+            "id": "p8-err-001",
+            "title": "Error Boundaries and fallback UI"
+          },
           {
             "id": "p8-err-002",
             "title": "Error Boundaries vs try-catch in async code"
@@ -1280,20 +2029,28 @@
         "id": "p8-perf",
         "title": "Performance and Optimization",
         "items": [
-          { "id": "p8-perf-001", "title": "React.memo" },
+          {
+            "id": "p8-perf-001",
+            "title": "React.memo"
+          },
           {
             "id": "p8-perf-002",
             "title": "Code splitting with React.lazy and Suspense"
           },
-          { "id": "p8-perf-003", "title": "Avoiding unnecessary re-renders" }
+          {
+            "id": "p8-perf-003",
+            "title": "Avoiding unnecessary re-renders"
+          }
         ]
       },
       {
         "id": "p8-debug",
         "title": "Debugging Tools",
         "items": [
-          { "id": "p8-debug-001", "title": "React DevTools" },
-          { "id": "p8-debug-002", "title": "Profiler tab" }
+          {
+            "id": "p8-debug-001",
+            "title": "React DevTools"
+          }
         ]
       },
       {
@@ -1302,16 +2059,18 @@
         "items": [
           {
             "id": "p8-test-001",
-            "title": "Component testing with React Testing Library"
-          },
-          { "id": "p8-test-002", "title": "Jest basics" }
+            "title": "Component testing with React Testing Library and Jest"
+          }
         ]
       },
       {
         "id": "p8-build",
         "title": "Build and Deployment",
         "items": [
-          { "id": "p8-build-001", "title": "Vite as the build tool" },
+          {
+            "id": "p8-build-001",
+            "title": "Vite as the build tool"
+          },
           {
             "id": "p8-build-002",
             "title": "Environment variables in React apps"
@@ -1332,44 +2091,98 @@
         "id": "p9-docker",
         "title": "Docker",
         "items": [
-          { "id": "p9-docker-001", "title": "What is containerization" },
           {
-            "id": "p9-docker-002",
-            "title": "Write a Dockerfile for Spring Boot app"
+            "id": "p9-docker-001",
+            "title": "What is containerization & Docker architecture"
+          },
+          {
+            "id": "p9-docker-006",
+            "title": "Images and containers"
           },
           {
             "id": "p9-docker-003",
-            "title": "Docker commands: build, run, push, pull"
+            "title": "Docker commands"
           },
-          { "id": "p9-docker-004", "title": "Docker Compose" },
-          { "id": "p9-docker-005", "title": "Docker Hub" }
+          {
+            "id": "p9-docker-007",
+            "title": "Port mapping & environment variables"
+          },
+          {
+            "id": "p9-docker-008",
+            "title": "Troubleshooting containers"
+          },
+          {
+            "id": "p9-docker-002",
+            "title": "Writing Dockerfile for Spring Boot app"
+          },
+          {
+            "id": "p9-docker-009",
+            "title": "Image layering & multi-stage builds"
+          },
+          {
+            "id": "p9-docker-010",
+            "title": "Volumes"
+          },
+          {
+            "id": "p9-docker-011",
+            "title": "Docker networking"
+          },
+          {
+            "id": "p9-docker-004",
+            "title": "Docker Compose for multi-container apps"
+          },
+          {
+            "id": "p9-docker-012",
+            "title": "Health checks, security basics & image tagging"
+          },
+          {
+            "id": "p9-docker-005",
+            "title": "Docker Hub"
+          }
         ]
       },
       {
         "id": "p9-k8s",
         "title": "Kubernetes",
         "items": [
-          { "id": "p9-k8s-001", "title": "Pods, Nodes, Clusters" },
-          { "id": "p9-k8s-002", "title": "Deployments and ReplicaSets" },
+          {
+            "id": "p9-k8s-001",
+            "title": "Pods, Nodes, Clusters"
+          },
+          {
+            "id": "p9-k8s-002",
+            "title": "Deployments and ReplicaSets"
+          },
           {
             "id": "p9-k8s-003",
             "title": "Services: ClusterIP, NodePort, LoadBalancer"
           },
-          { "id": "p9-k8s-004", "title": "ConfigMaps and Secrets" },
-          { "id": "p9-k8s-005", "title": "Basic kubectl commands" }
+          {
+            "id": "p9-k8s-004",
+            "title": "ConfigMaps and Secrets"
+          },
+          {
+            "id": "p9-k8s-005",
+            "title": "Basic kubectl commands"
+          }
         ]
       },
       {
         "id": "p9-ci",
         "title": "CI/CD Pipeline",
         "items": [
-          { "id": "p9-ci-001", "title": "GitHub Actions basics" },
+          {
+            "id": "p9-ci-001",
+            "title": "GitHub Actions basics"
+          },
           {
             "id": "p9-ci-002",
-            "title": "Workflow for a full stack app (backend + frontend)"
+            "title": "Writing a workflow for a full stack app (backend + frontend)"
           },
-          { "id": "p9-ci-003", "title": "Automated testing and deployment" },
-          { "id": "p9-ci-004", "title": "Jenkins basics" }
+          {
+            "id": "p9-ci-003",
+            "title": "Automated testing and deployment"
+          }
         ]
       },
       {
@@ -1380,8 +2193,14 @@
             "id": "p9-redis-001",
             "title": "What is caching and why it matters"
           },
-          { "id": "p9-redis-002", "title": "Redis data structures" },
-          { "id": "p9-redis-003", "title": "Spring Boot Redis integration" },
+          {
+            "id": "p9-redis-002",
+            "title": "Redis data structures"
+          },
+          {
+            "id": "p9-redis-003",
+            "title": "Spring Boot Redis integration"
+          },
           {
             "id": "p9-redis-004",
             "title": "Cache strategies: Write-through, Write-back, Cache-aside"
@@ -1394,7 +2213,7 @@
         "items": [
           {
             "id": "p9-host-001",
-            "title": "Deploying Spring Boot backend (Render/Railway/AWS EC2)"
+            "title": "Deploying Spring Boot backend (Render/Railway/AWS EC2 basics)"
           },
           {
             "id": "p9-host-002",
@@ -1404,7 +2223,128 @@
             "id": "p9-host-003",
             "title": "Environment configuration across dev/staging/prod"
           },
-          { "id": "p9-host-004", "title": "Nginx as a reverse proxy" }
+          {
+            "id": "p9-host-004",
+            "title": "Basics of Nginx as a reverse proxy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phase-10",
+    "title": "Developer Tools",
+    "sections": [
+      {
+        "id": "p10-git",
+        "title": "Git and GitHub",
+        "items": [
+          {
+            "id": "p10-git-001",
+            "title": "What is version control and why we need it"
+          },
+          {
+            "id": "p10-git-002",
+            "title": "Git installation and configuration"
+          },
+          {
+            "id": "p10-git-003",
+            "title": "Repository, working directory, staging area, commit"
+          },
+          {
+            "id": "p10-git-004",
+            "title": "init, clone, add, commit, status, log, diff"
+          },
+          {
+            "id": "p10-git-005",
+            "title": "Branching: branch, checkout/switch, merge"
+          },
+          {
+            "id": "p10-git-006",
+            "title": "Merge conflicts and how to resolve them"
+          },
+          {
+            "id": "p10-git-007",
+            "title": "Remote repositories: remote, push, pull, fetch"
+          },
+          {
+            "id": "p10-git-008",
+            "title": "GitHub: creating a repo, README, .gitignore"
+          },
+          {
+            "id": "p10-git-009",
+            "title": "Pull requests and code review basics"
+          },
+          {
+            "id": "p10-git-010",
+            "title": "Feature branch workflow"
+          },
+          {
+            "id": "p10-git-011",
+            "title": "Undoing changes: restore, reset, revert, stash"
+          },
+          {
+            "id": "p10-git-012",
+            "title": "Rebase vs merge (idea)"
+          },
+          {
+            "id": "p10-git-013",
+            "title": "SSH key / token setup for GitHub"
+          },
+          {
+            "id": "p10-git-014",
+            "title": "Keeping secrets out of Git (.gitignore, env files)"
+          }
+        ]
+      },
+      {
+        "id": "p10-linux",
+        "title": "Linux Command Line Basics",
+        "items": [
+          {
+            "id": "p10-linux-001",
+            "title": "File system structure and navigation (pwd, ls, cd)"
+          },
+          {
+            "id": "p10-linux-002",
+            "title": "Files and directories (mkdir, touch, cp, mv, rm)"
+          },
+          {
+            "id": "p10-linux-003",
+            "title": "Viewing files (cat, less, head, tail, tail -f for logs)"
+          },
+          {
+            "id": "p10-linux-004",
+            "title": "Searching (grep, find)"
+          },
+          {
+            "id": "p10-linux-005",
+            "title": "Permissions and ownership (chmod, chown)"
+          },
+          {
+            "id": "p10-linux-006",
+            "title": "Processes (ps, top, kill)"
+          },
+          {
+            "id": "p10-linux-007",
+            "title": "Network basics (curl, ping, netstat/ss, ports)"
+          },
+          {
+            "id": "p10-linux-008",
+            "title": "Environment variables and the PATH"
+          },
+          {
+            "id": "p10-linux-009",
+            "title": "Package manager basics (apt)"
+          },
+          {
+            "id": "p10-linux-010",
+            "title": "SSH into a remote server and file transfer (scp)"
+          },
+          {
+            "id": "p10-linux-011",
+            "title": "Shell scripting basics"
+          }
         ]
       }
     ]
