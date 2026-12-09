@@ -156,7 +156,6 @@ export function ProgressProvider({ children }) {
     };
   }, [state]);
 
-  // Apply theme to the page.
   useEffect(() => {
     document.documentElement.classList.toggle(
       "dark",
