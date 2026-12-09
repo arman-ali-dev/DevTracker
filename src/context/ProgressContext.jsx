@@ -164,7 +164,6 @@ export function ProgressProvider({ children }) {
     );
   }, [state.settings.theme]);
 
-  // Stable action functions so memoised rows do not re-render for no reason.
   const actions = useMemo(
     () => ({
       toggleRoadmap: (id, done) =>
