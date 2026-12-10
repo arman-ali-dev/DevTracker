@@ -133,7 +133,6 @@ function reducer(state, action) {
 }
 
 export function ProgressProvider({ children }) {
-  // Load once. If storage fails we keep working in memory.
   const initial = useRef(null);
   if (initial.current === null) initial.current = loadState();
 
