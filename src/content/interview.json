@@ -3141,5 +3141,159 @@
     "topic": "Spring Boot and Backend",
     "priority": "must",
     "question": "What is CORS, and how do you configure it in Spring Boot?"
+  },
+  {
+    "id": "450",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What is a monolith? What are its advantages?"
+  },
+  {
+    "id": "451",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "Why does a monolith fail as the application grows?"
+  },
+  {
+    "id": "452",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What are microservices? What are their advantages and disadvantages?"
+  },
+  {
+    "id": "453",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "Monolith vs microservices: what is the difference?"
+  },
+  {
+    "id": "454",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "When should you use microservices, and when should you avoid them?"
+  },
+  {
+    "id": "455",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What are the main components of a microservices architecture?"
+  },
+  {
+    "id": "456",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What is inter-service communication?"
+  },
+  {
+    "id": "457",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What is synchronous communication?"
+  },
+  {
+    "id": "458",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How do you call another service using RestTemplate?"
+  },
+  {
+    "id": "459",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How do you call another service using RestClient?"
+  },
+  {
+    "id": "460",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How do you call another service using FeignClient?"
+  },
+  {
+    "id": "461",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How do you configure timeouts, retry, logging and error handling in Feign?"
+  },
+  {
+    "id": "462",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "RestTemplate vs RestClient vs FeignClient: what is the difference, and when do you use which?"
+  },
+  {
+    "id": "463",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What problems come with hardcoded service URLs in microservices?"
+  },
+  {
+    "id": "464",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What is service discovery?"
+  },
+  {
+    "id": "465",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "Client-side discovery vs server-side discovery: what is the difference?"
+  },
+  {
+    "id": "466",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How do you set up a Eureka Server?"
+  },
+  {
+    "id": "467",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What happens at startup, and what are heartbeats, eviction and the local cache in Eureka?"
+  },
+  {
+    "id": "468",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How does a Feign client resolve a service name into an actual host:port?"
+  },
+  {
+    "id": "469",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "How does load balancing work?"
+  },
+  {
+    "id": "470",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What is self-preservation mode in Eureka?"
+  },
+  {
+    "id": "471",
+    "group": "Microservices",
+    "topic": "Microservices",
+    "priority": "must",
+    "question": "What happens if the Eureka Server goes down?"
   }
 ]
