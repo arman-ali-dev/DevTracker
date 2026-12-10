@@ -1,4 +1,3 @@
-// Returns the list of ids that appear more than once.
 export function findDuplicateIds(list) {
   const seen = new Set();
   const dupes = new Set();
