@@ -26,7 +26,6 @@ const defaults = {
   interview: { done: false, confidence: "none", answer: "" },
 };
 
-// Update one item. Every change refreshes updatedAt.
 function patchItem(state, kind, id, patch, now) {
   const old = state[kind][id] || defaults[kind];
   return {
@@ -38,7 +37,6 @@ function patchItem(state, kind, id, patch, now) {
   };
 }
 
-// Make a unique id for a new project or task.
 function newId() {
   if (window.crypto && window.crypto.randomUUID)
     return window.crypto.randomUUID();
