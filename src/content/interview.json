@@ -3295,5 +3295,103 @@
     "topic": "Microservices",
     "priority": "must",
     "question": "What happens if the Eureka Server goes down?"
+  },
+  {
+    "id": "472",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is a database and a DBMS? Why do we use a database instead of plain files?"
+  },
+  {
+    "id": "473",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "RDBMS vs NoSQL: what is the difference, and when do you choose which?"
+  },
+  {
+    "id": "474",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "Explain the differences between SQL and MySQL?"
+  },
+  {
+    "id": "475",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What are a table, a row and a column?"
+  },
+  {
+    "id": "476",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is storage engine? What are the different storage engines available in MySQL?"
+  },
+  {
+    "id": "477",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is a schema?"
+  },
+  {
+    "id": "478",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What are the SQL categories?"
+  },
+  {
+    "id": "479",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "DELETE vs TRUNCATE vs DROP: what is the difference?"
+  },
+  {
+    "id": "480",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What are the different data types available in MySQL?"
+  },
+  {
+    "id": "481",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "CHAR vs VARCHAR: what is the difference?"
+  },
+  {
+    "id": "482",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "DATETIME vs TIMESTAMP: what is the difference?"
+  },
+  {
+    "id": "483",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is NULL? How is it different from 0 and an empty string, and how do you check for it?"
+  },
+  {
+    "id": "484",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "How do aggregate functions behave with NULL?"
+  },
+  {
+    "id": "485",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "Explain the main difference between FLOAT and DOUBLE?"
   }
 ]
