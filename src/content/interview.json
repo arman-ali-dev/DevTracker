@@ -3393,5 +3393,82 @@
     "topic": "Database",
     "priority": "must",
     "question": "Explain the main difference between FLOAT and DOUBLE?"
+  },
+  {
+    "id": "486",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is a primary key?"
+  },
+  {
+    "id": "487",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is a composite key?"
+  },
+  {
+    "id": "488",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is a foreign key?"
+  },
+  {
+    "id": "489",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is unique key?"
+  },
+  {
+    "id": "490",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What are candidate, alternate and surrogate keys?"
+  },
+  {
+    "id": "491",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "Surrogate key vs natural key: What is difference?"
+  },
+  {
+    "id": "492",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What constraints are available in MySQL?"
+  },
+  {
+    "id": "493",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What are the cascading rules? and when do you use each."
+  },
+  {
+    "id": "494",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is relationship in SQL? Where does the foreign key go in each case?"
+  },
+  {
+    "id": "495",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is CRUD, and what is the difference between INSERT, UPDATE and DELETE?"
+  },
+  {
+    "id": "496",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "How does NOW() differ from CURRENT_DATE()?"
   }
 ]
