@@ -3470,5 +3470,61 @@
     "topic": "Database",
     "priority": "must",
     "question": "How does NOW() differ from CURRENT_DATE()?"
+  },
+  {
+    "id": "497",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is ORDER BY, LIMIT and OFFSET?"
+  },
+  {
+    "id": "498",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What does DISTINCT do? What is the difference between COUNT(*), COUNT(column) and COUNT(DISTINCT column)?"
+  },
+  {
+    "id": "499",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What does GROUP BY do?"
+  },
+  {
+    "id": "500",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "WHERE vs HAVING: what is the difference? Can you use an aggregate function in WHERE?"
+  },
+  {
+    "id": "501",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is the logical order of SQL execution?"
+  },
+  {
+    "id": "502",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "Why can't you use a column alias in WHERE, but can in ORDER BY?"
+  },
+  {
+    "id": "503",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "How does CASE work?"
+  },
+  {
+    "id": "504",
+    "group": "Database",
+    "topic": "Database",
+    "priority": "must",
+    "question": "What is the difference between IFNULL, COALESCE and NULLIF?"
   }
 ]
