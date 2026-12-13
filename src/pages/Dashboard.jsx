@@ -121,6 +121,7 @@ function MiniBars({ title, groups, map }) {
   );
 }
 
+// hello
 export default function Dashboard() {
   const { state } = useProgress();
 
