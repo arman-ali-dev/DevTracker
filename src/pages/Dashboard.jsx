@@ -130,7 +130,6 @@ export default function Dashboard() {
     const i = countDone(interview, state.interview);
     const overall = combine([r, d, i]);
 
-    // Project tasks (done today / recent activity also include them).
     const allTasks = state.projects.flatMap((p) =>
       p.tasks.map((t) => ({ ...t, projectName: p.name })),
     );
