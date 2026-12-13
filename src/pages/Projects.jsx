@@ -6,7 +6,6 @@ import Accordion from "../components/Accordion.jsx";
 import Checkbox from "../components/Checkbox.jsx";
 import ProgressBar from "../components/ProgressBar.jsx";
 
-// Every project has these two categories.
 const CATEGORIES = [
   { key: "frontend", label: "Frontend" },
   { key: "backend", label: "Backend" },
